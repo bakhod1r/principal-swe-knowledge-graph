@@ -1,0 +1,1031 @@
+# Algorithms Structure
+
+- **01. Algorithmic Complexity/**
+  - **01. Time vs Space Complexity/**
+    - Time vs Space Complexity Edge Cases and Optimization
+    - Time vs Space Complexity Foundations and Invariants
+    - Time vs Space Complexity Production Implementation and Complexity
+    - Time vs Space Complexity
+  - **02. How to Calculate Complexity/**
+    - How to Calculate Complexity Edge Cases and Optimization
+    - How to Calculate Complexity Foundations and Invariants
+    - How to Calculate Complexity Production Implementation and Complexity
+    - How to Calculate Complexity
+  - **03. Common Runtimes/**
+    - Common Runtimes Edge Cases and Optimization
+    - Common Runtimes Foundations and Invariants
+    - Common Runtimes Production Implementation and Complexity
+    - Common Runtimes
+  - **04. Asymptotic Notation/**
+    - Asymptotic Notation Edge Cases and Optimization
+    - Asymptotic Notation Foundations and Invariants
+    - Asymptotic Notation Production Implementation and Complexity
+    - Asymptotic Notation
+  - **05. Amortized Analysis/**
+    - Amortized Analysis Edge Cases and Optimization
+    - Amortized Analysis Foundations and Invariants
+    - Amortized Analysis Production Implementation and Complexity
+    - Amortized Analysis
+  - **06. Complexity Classes P Np/**
+    - Complexity Classes P Np Edge Cases and Optimization
+    - Complexity Classes P Np Foundations and Invariants
+    - Complexity Classes P Np Production Implementation and Complexity
+    - Complexity Classes P Np
+  - **07. Reductions and Np Completeness/**
+    - Reductions and Np Completeness Edge Cases and Optimization
+    - Reductions and Np Completeness Foundations and Invariants
+    - Reductions and Np Completeness Production Implementation and Complexity
+    - Reductions and Np Completeness
+  - **08. Approximation and Hardness/**
+    - Approximation and Hardness Edge Cases and Optimization
+    - Approximation and Hardness Foundations and Invariants
+    - Approximation and Hardness Production Implementation and Complexity
+    - Approximation and Hardness
+  - **09. Lower Bounds and Adversary Arguments/**
+    - Lower Bounds and Adversary Arguments Edge Cases and Optimization
+    - Lower Bounds and Adversary Arguments Foundations and Invariants
+    - Lower Bounds and Adversary Arguments Production Implementation and Complexity
+    - Lower Bounds and Adversary Arguments
+  - Algorithmic Complexity
+- **02. Sorting Algorithms/**
+  - **01. Bubble Sort/**
+    - Bubble Sort Edge Cases and Optimization
+    - Bubble Sort Foundations and Invariants
+    - Bubble Sort Production Implementation and Complexity
+    - Bubble Sort
+  - **02. Merge Sort/**
+    - Merge Sort Edge Cases and Optimization
+    - Merge Sort Foundations and Invariants
+    - Merge Sort Production Implementation and Complexity
+    - Merge Sort
+  - **03. Insertion Sort/**
+    - Insertion Sort Edge Cases and Optimization
+    - Insertion Sort Foundations and Invariants
+    - Insertion Sort Production Implementation and Complexity
+    - Insertion Sort
+  - **04. Quick Sort/**
+    - Quick Sort Edge Cases and Optimization
+    - Quick Sort Foundations and Invariants
+    - Quick Sort Production Implementation and Complexity
+    - Quick Sort
+  - **05. Selection Sort/**
+    - Selection Sort Edge Cases and Optimization
+    - Selection Sort Foundations and Invariants
+    - Selection Sort Production Implementation and Complexity
+    - Selection Sort
+  - **06. Heap Sort/**
+    - Heap Sort Edge Cases and Optimization
+    - Heap Sort Foundations and Invariants
+    - Heap Sort Production Implementation and Complexity
+    - Heap Sort
+  - **07. Counting Sort/**
+    - Counting Sort Edge Cases and Optimization
+    - Counting Sort Foundations and Invariants
+    - Counting Sort Production Implementation and Complexity
+    - Counting Sort
+  - **08. Radix Sort/**
+    - Radix Sort Edge Cases and Optimization
+    - Radix Sort Foundations and Invariants
+    - Radix Sort Production Implementation and Complexity
+    - Radix Sort
+  - **09. Bucket Sort/**
+    - Bucket Sort Edge Cases and Optimization
+    - Bucket Sort Foundations and Invariants
+    - Bucket Sort Production Implementation and Complexity
+    - Bucket Sort
+  - **10. Shell Sort/**
+    - Shell Sort Edge Cases and Optimization
+    - Shell Sort Foundations and Invariants
+    - Shell Sort Production Implementation and Complexity
+    - Shell Sort
+  - **11. Tim Sort/**
+    - Tim Sort Edge Cases and Optimization
+    - Tim Sort Foundations and Invariants
+    - Tim Sort Production Implementation and Complexity
+    - Tim Sort
+  - **12. Intro Sort/**
+    - Intro Sort Edge Cases and Optimization
+    - Intro Sort Foundations and Invariants
+    - Intro Sort Production Implementation and Complexity
+    - Intro Sort
+  - Sorting Algorithms
+- **03. Search Algorithms/**
+  - **01. Linear Search/**
+    - Linear Search Edge Cases and Optimization
+    - Linear Search Foundations and Invariants
+    - Linear Search Production Implementation and Complexity
+    - Linear Search
+  - **02. Binary Search/**
+    - Binary Search Edge Cases and Optimization
+    - Binary Search Foundations and Invariants
+    - Binary Search Production Implementation and Complexity
+    - Binary Search
+  - **03. Ternary Search/**
+    - Ternary Search Edge Cases and Optimization
+    - Ternary Search Foundations and Invariants
+    - Ternary Search Production Implementation and Complexity
+    - Ternary Search
+  - **04. Newton Method/**
+    - Newton Method Edge Cases and Optimization
+    - Newton Method Foundations and Invariants
+    - Newton Method Production Implementation and Complexity
+    - Newton Method
+  - **05. Binary Search on Answer/**
+    - Binary Search on Answer Edge Cases and Optimization
+    - Binary Search on Answer Foundations and Invariants
+    - Binary Search on Answer Production Implementation and Complexity
+    - Binary Search on Answer
+  - **06. Jump Search/**
+    - Jump Search Edge Cases and Optimization
+    - Jump Search Foundations and Invariants
+    - Jump Search Production Implementation and Complexity
+    - Jump Search
+  - **07. Interpolation Search/**
+    - Interpolation Search Edge Cases and Optimization
+    - Interpolation Search Foundations and Invariants
+    - Interpolation Search Production Implementation and Complexity
+    - Interpolation Search
+  - **08. Exponential Search/**
+    - Exponential Search Edge Cases and Optimization
+    - Exponential Search Foundations and Invariants
+    - Exponential Search Production Implementation and Complexity
+    - Exponential Search
+  - **09. Fibonacci Search/**
+    - Fibonacci Search Edge Cases and Optimization
+    - Fibonacci Search Foundations and Invariants
+    - Fibonacci Search Production Implementation and Complexity
+    - Fibonacci Search
+  - Search Algorithms
+- **04. Dynamic Programming/**
+  - **01. Memoization vs Tabulation/**
+    - Memoization vs Tabulation Edge Cases and Optimization
+    - Memoization vs Tabulation Foundations and Invariants
+    - Memoization vs Tabulation Production Implementation and Complexity
+    - Memoization vs Tabulation
+  - **02. Knapsack/**
+    - Knapsack Edge Cases and Optimization
+    - Knapsack Foundations and Invariants
+    - Knapsack Production Implementation and Complexity
+    - Knapsack
+  - **03. LCS LIS/**
+    - LCS LIS Edge Cases and Optimization
+    - LCS LIS Foundations and Invariants
+    - LCS LIS Production Implementation and Complexity
+    - LCS LIS
+  - **04. Edit Distance/**
+    - Edit Distance Edge Cases and Optimization
+    - Edit Distance Foundations and Invariants
+    - Edit Distance Production Implementation and Complexity
+    - Edit Distance
+  - **05. Interval Dp/**
+    - Interval Dp Edge Cases and Optimization
+    - Interval Dp Foundations and Invariants
+    - Interval Dp Production Implementation and Complexity
+    - Interval Dp
+  - **06. Bitmask Dp/**
+    - Bitmask Dp Edge Cases and Optimization
+    - Bitmask Dp Foundations and Invariants
+    - Bitmask Dp Production Implementation and Complexity
+    - Bitmask Dp
+  - **07. Tree Dp/**
+    - Tree Dp Edge Cases and Optimization
+    - Tree Dp Foundations and Invariants
+    - Tree Dp Production Implementation and Complexity
+    - Tree Dp
+  - **08. Digit Dp/**
+    - Digit Dp Edge Cases and Optimization
+    - Digit Dp Foundations and Invariants
+    - Digit Dp Production Implementation and Complexity
+    - Digit Dp
+  - **09. Sos Dp/**
+    - Sos Dp Edge Cases and Optimization
+    - Sos Dp Foundations and Invariants
+    - Sos Dp Production Implementation and Complexity
+    - Sos Dp
+  - **10. Convex Hull Trick Li Chao/**
+    - Convex Hull Trick Li Chao Edge Cases and Optimization
+    - Convex Hull Trick Li Chao Foundations and Invariants
+    - Convex Hull Trick Li Chao Production Implementation and Complexity
+    - Convex Hull Trick Li Chao
+  - **11. Slope Trick/**
+    - Slope Trick Edge Cases and Optimization
+    - Slope Trick Foundations and Invariants
+    - Slope Trick Production Implementation and Complexity
+    - Slope Trick
+  - **12. Divide Conquer Optimization/**
+    - Divide Conquer Optimization Edge Cases and Optimization
+    - Divide Conquer Optimization Foundations and Invariants
+    - Divide Conquer Optimization Production Implementation and Complexity
+    - Divide Conquer Optimization
+  - **13. Smawk Monge Matrix/**
+    - Smawk Monge Matrix Edge Cases and Optimization
+    - Smawk Monge Matrix Foundations and Invariants
+    - Smawk Monge Matrix Production Implementation and Complexity
+    - Smawk Monge Matrix
+  - **14. Knuth Optimization/**
+    - Knuth Optimization Edge Cases and Optimization
+    - Knuth Optimization Foundations and Invariants
+    - Knuth Optimization Production Implementation and Complexity
+    - Knuth Optimization
+  - **15. Aliens Trick Lagrangian/**
+    - Aliens Trick Lagrangian Edge Cases and Optimization
+    - Aliens Trick Lagrangian Foundations and Invariants
+    - Aliens Trick Lagrangian Production Implementation and Complexity
+    - Aliens Trick Lagrangian
+  - **16. Profile Dp/**
+    - Profile Dp Edge Cases and Optimization
+    - Profile Dp Foundations and Invariants
+    - Profile Dp Production Implementation and Complexity
+    - Profile Dp
+  - **17. Nim/**
+    - Nim Edge Cases and Optimization
+    - Nim Foundations and Invariants
+    - Nim Production Implementation and Complexity
+    - Nim
+  - **18. Sprague Grundy/**
+    - Sprague Grundy Edge Cases and Optimization
+    - Sprague Grundy Foundations and Invariants
+    - Sprague Grundy Production Implementation and Complexity
+    - Sprague Grundy
+  - **19. Minimax Alpha Beta/**
+    - Minimax Alpha Beta Edge Cases and Optimization
+    - Minimax Alpha Beta Foundations and Invariants
+    - Minimax Alpha Beta Production Implementation and Complexity
+    - Minimax Alpha Beta
+  - **20. Game Dp/**
+    - Game Dp Edge Cases and Optimization
+    - Game Dp Foundations and Invariants
+    - Game Dp Production Implementation and Complexity
+    - Game Dp
+  - **21. Josephus Problem/**
+    - Josephus Problem Edge Cases and Optimization
+    - Josephus Problem Foundations and Invariants
+    - Josephus Problem Production Implementation and Complexity
+    - Josephus Problem
+  - **22. Coin Change/**
+    - Coin Change Edge Cases and Optimization
+    - Coin Change Foundations and Invariants
+    - Coin Change Production Implementation and Complexity
+    - Coin Change
+  - **23. Matrix Chain Multiplication/**
+    - Matrix Chain Multiplication Edge Cases and Optimization
+    - Matrix Chain Multiplication Foundations and Invariants
+    - Matrix Chain Multiplication Production Implementation and Complexity
+    - Matrix Chain Multiplication
+  - **24. Rod Cutting/**
+    - Rod Cutting Edge Cases and Optimization
+    - Rod Cutting Foundations and Invariants
+    - Rod Cutting Production Implementation and Complexity
+    - Rod Cutting
+  - **25. Subset Sum Partition/**
+    - Subset Sum Partition Edge Cases and Optimization
+    - Subset Sum Partition Foundations and Invariants
+    - Subset Sum Partition Production Implementation and Complexity
+    - Subset Sum Partition
+  - **26. Word Break/**
+    - Word Break Edge Cases and Optimization
+    - Word Break Foundations and Invariants
+    - Word Break Production Implementation and Complexity
+    - Word Break
+  - **27. Egg Dropping/**
+    - Egg Dropping Edge Cases and Optimization
+    - Egg Dropping Foundations and Invariants
+    - Egg Dropping Production Implementation and Complexity
+    - Egg Dropping
+  - **28. Kadane Max Subarray/**
+    - Kadane Max Subarray Edge Cases and Optimization
+    - Kadane Max Subarray Foundations and Invariants
+    - Kadane Max Subarray Production Implementation and Complexity
+    - Kadane Max Subarray
+  - **29. Games on Graphs/**
+    - Games on Graphs Edge Cases and Optimization
+    - Games on Graphs Foundations and Invariants
+    - Games on Graphs Production Implementation and Complexity
+    - Games on Graphs
+  - Dynamic Programming
+- **05. Greedy Algorithms/**
+  - **01. Activity Selection/**
+    - Activity Selection Edge Cases and Optimization
+    - Activity Selection Foundations and Invariants
+    - Activity Selection Production Implementation and Complexity
+    - Activity Selection
+  - **02. Huffman/**
+    - Huffman Edge Cases and Optimization
+    - Huffman Foundations and Invariants
+    - Huffman Production Implementation and Complexity
+    - Huffman
+  - **03. Fractional Knapsack/**
+    - Fractional Knapsack Edge Cases and Optimization
+    - Fractional Knapsack Foundations and Invariants
+    - Fractional Knapsack Production Implementation and Complexity
+    - Fractional Knapsack
+  - **04. Job Scheduling/**
+    - Job Scheduling Edge Cases and Optimization
+    - Job Scheduling Foundations and Invariants
+    - Job Scheduling Production Implementation and Complexity
+    - Job Scheduling
+  - **05. Exchange Argument/**
+    - Exchange Argument Edge Cases and Optimization
+    - Exchange Argument Foundations and Invariants
+    - Exchange Argument Production Implementation and Complexity
+    - Exchange Argument
+  - **06. Interval Scheduling Variations/**
+    - Interval Scheduling Variations Edge Cases and Optimization
+    - Interval Scheduling Variations Foundations and Invariants
+    - Interval Scheduling Variations Production Implementation and Complexity
+    - Interval Scheduling Variations
+  - **07. Set Cover Approximation/**
+    - Set Cover Approximation Edge Cases and Optimization
+    - Set Cover Approximation Foundations and Invariants
+    - Set Cover Approximation Production Implementation and Complexity
+    - Set Cover Approximation
+  - **08. Vertex Cover Approximation/**
+    - Vertex Cover Approximation Edge Cases and Optimization
+    - Vertex Cover Approximation Foundations and Invariants
+    - Vertex Cover Approximation Production Implementation and Complexity
+    - Vertex Cover Approximation
+  - Greedy Algorithms
+- **06. Divide and Conquer/**
+  - **01. Merge Sort/**
+    - Merge Sort (Divide and Conquer)
+    - Merge Sort Edge Cases and Optimization (Merge Sort)
+    - Merge Sort Foundations and Invariants (Merge Sort)
+    - Merge Sort Production Implementation and Complexity (Merge Sort)
+  - **02. Quicksort/**
+    - Quicksort Edge Cases and Optimization
+    - Quicksort Foundations and Invariants
+    - Quicksort Production Implementation and Complexity
+    - Quicksort
+  - **03. Master Theorem/**
+    - Master Theorem Edge Cases and Optimization
+    - Master Theorem Foundations and Invariants
+    - Master Theorem Production Implementation and Complexity
+    - Master Theorem
+  - **04. Karatsuba/**
+    - Karatsuba Edge Cases and Optimization
+    - Karatsuba Foundations and Invariants
+    - Karatsuba Production Implementation and Complexity
+    - Karatsuba
+  - **05. FFT/**
+    - FFT Edge Cases and Optimization
+    - FFT Foundations and Invariants
+    - FFT Production Implementation and Complexity
+    - FFT
+  - **06. Meet in the Middle/**
+    - Meet in the Middle Edge Cases and Optimization
+    - Meet in the Middle Foundations and Invariants
+    - Meet in the Middle Production Implementation and Complexity
+    - Meet in the Middle
+  - Divide and Conquer
+- **07. Backtracking/**
+  - **01. Fundamentals/**
+    - Backtracking Concept
+    - Backtracking Template
+    - Base Case
+    - Choose - Explore - Undo
+    - Decision Tree
+    - Fundamentals
+    - Pruning
+    - State, Choice, Constraint
+    - Time & Space Complexity
+  - **02. Combinatorial Generation/**
+    - Combination Sum II
+    - Combination Sum
+    - Combinations
+    - Combinatorial Generation
+    - Letter Combinations of a Phone Number
+    - Permutations II
+    - Permutations
+    - Subsets II
+    - Subsets
+  - **03. Constraint Satisfaction/**
+    - Constraint Satisfaction
+    - Crossword Puzzle
+    - General CSP Model
+    - Graph Coloring
+    - N Queens
+    - Sudoku
+  - **04. Grid and Path Backtracking/**
+    - Grid and Path Backtracking
+    - Knight Tour
+    - Rat in Maze
+    - Unique Paths with Constraints
+    - Word Search II
+    - Word Search
+  - **05. String Backtracking/**
+    - Expression Add Operators
+    - Generate Parentheses
+    - Palindrome Partitioning
+    - Restore IP Addresses
+    - String Backtracking
+  - **06. Optimization & Pruning/**
+    - Bounding Functions
+    - Branch and Bound
+    - Feasibility Pruning
+    - Heuristic Ordering
+    - Optimization & Pruning
+    - Symmetry Breaking
+    - Upper and Lower Bounds
+  - **07. Advanced Backtracking/**
+    - Advanced Backtracking
+    - Backtracking + Dynamic Programming
+    - Bitmask Backtracking
+    - Duplicate Handling
+    - In-place Backtracking
+    - Memoized Backtracking
+  - **08. State-Space Search/**
+    - 15 Puzzle
+    - Backtracking vs DFS vs BFS vs A Star
+    - Branch & Bound Search
+    - State Representation
+    - State Transition
+    - State-Space Search
+    - Visited States
+  - Backtracking
+- **08. String Algorithms/**
+  - **01. KMP/**
+    - KMP Edge Cases and Optimization
+    - KMP Foundations and Invariants
+    - KMP Production Implementation and Complexity
+    - KMP
+  - **02. Z Function/**
+    - Z Function Edge Cases and Optimization
+    - Z Function Foundations and Invariants
+    - Z Function Production Implementation and Complexity
+    - Z Function
+  - **03. Rabin Karp/**
+    - Rabin Karp Edge Cases and Optimization
+    - Rabin Karp Foundations and Invariants
+    - Rabin Karp Production Implementation and Complexity
+    - Rabin Karp
+  - **04. Suffix Arrays/**
+    - Suffix Arrays Edge Cases and Optimization
+    - Suffix Arrays Foundations and Invariants
+    - Suffix Arrays Production Implementation and Complexity
+    - Suffix Arrays
+  - **05. Aho Corasick/**
+    - Aho Corasick Edge Cases and Optimization
+    - Aho Corasick Foundations and Invariants
+    - Aho Corasick Production Implementation and Complexity
+    - Aho Corasick
+  - **06. Edit Distance/**
+    - Edit Distance (String Algorithms)
+    - Edit Distance Edge Cases and Optimization (Edit Distance)
+    - Edit Distance Foundations and Invariants (Edit Distance)
+    - Edit Distance Production Implementation and Complexity (Edit Distance)
+  - **07. Tries/**
+    - Tries Edge Cases and Optimization
+    - Tries Foundations and Invariants
+    - Tries Production Implementation and Complexity
+    - Tries
+  - **08. Boyer Moore/**
+    - Boyer Moore Edge Cases and Optimization
+    - Boyer Moore Foundations and Invariants
+    - Boyer Moore Production Implementation and Complexity
+    - Boyer Moore
+  - **09. Boyer Moore Horspool/**
+    - Boyer Moore Horspool Edge Cases and Optimization
+    - Boyer Moore Horspool Foundations and Invariants
+    - Boyer Moore Horspool Production Implementation and Complexity
+    - Boyer Moore Horspool
+  - **10. Burrows Wheeler Transform/**
+    - Burrows Wheeler Transform Edge Cases and Optimization
+    - Burrows Wheeler Transform Foundations and Invariants
+    - Burrows Wheeler Transform Production Implementation and Complexity
+    - Burrows Wheeler Transform
+  - **11. Manacher Algorithm/**
+    - Manacher Algorithm Edge Cases and Optimization
+    - Manacher Algorithm Foundations and Invariants
+    - Manacher Algorithm Production Implementation and Complexity
+    - Manacher Algorithm
+  - **12. Suffix Automaton/**
+    - Suffix Automaton Edge Cases and Optimization
+    - Suffix Automaton Foundations and Invariants
+    - Suffix Automaton Production Implementation and Complexity
+    - Suffix Automaton
+  - **13. Suffix Tree Ukkonen/**
+    - Suffix Tree Ukkonen Edge Cases and Optimization
+    - Suffix Tree Ukkonen Foundations and Invariants
+    - Suffix Tree Ukkonen Production Implementation and Complexity
+    - Suffix Tree Ukkonen
+  - **14. Palindromic Tree Eertree/**
+    - Palindromic Tree Eertree Edge Cases and Optimization
+    - Palindromic Tree Eertree Foundations and Invariants
+    - Palindromic Tree Eertree Production Implementation and Complexity
+    - Palindromic Tree Eertree
+  - **15. Lyndon Decomposition/**
+    - Lyndon Decomposition Edge Cases and Optimization
+    - Lyndon Decomposition Foundations and Invariants
+    - Lyndon Decomposition Production Implementation and Complexity
+    - Lyndon Decomposition
+  - **16. Expression Parsing/**
+    - Expression Parsing Edge Cases and Optimization
+    - Expression Parsing Foundations and Invariants
+    - Expression Parsing Production Implementation and Complexity
+    - Expression Parsing
+  - String Algorithms
+- **09. Bit Manipulation/**
+  - **01. Bit Tricks/**
+    - Bit Tricks Edge Cases and Optimization
+    - Bit Tricks Foundations and Invariants
+    - Bit Tricks Production Implementation and Complexity
+    - Bit Tricks
+  - **02. Xor Pairing/**
+    - Xor Pairing Edge Cases and Optimization
+    - Xor Pairing Foundations and Invariants
+    - Xor Pairing Production Implementation and Complexity
+    - Xor Pairing
+  - **03. Bitmask Enumeration/**
+    - Bitmask Enumeration Edge Cases and Optimization
+    - Bitmask Enumeration Foundations and Invariants
+    - Bitmask Enumeration Production Implementation and Complexity
+    - Bitmask Enumeration
+  - **04. Bit Parallel/**
+    - Bit Parallel Edge Cases and Optimization
+    - Bit Parallel Foundations and Invariants
+    - Bit Parallel Production Implementation and Complexity
+    - Bit Parallel
+  - **05. Gosper Hack Gray Code/**
+    - Gosper Hack Gray Code Edge Cases and Optimization
+    - Gosper Hack Gray Code Foundations and Invariants
+    - Gosper Hack Gray Code Production Implementation and Complexity
+    - Gosper Hack Gray Code
+  - **06. Binary Trie Xor Basis/**
+    - Binary Trie Xor Basis Edge Cases and Optimization
+    - Binary Trie Xor Basis Foundations and Invariants
+    - Binary Trie Xor Basis Production Implementation and Complexity
+    - Binary Trie Xor Basis
+  - Bit Manipulation
+- **10. Number Theory/**
+  - **01. GCD LCM/**
+    - GCD LCM Edge Cases and Optimization
+    - GCD LCM Foundations and Invariants
+    - GCD LCM Production Implementation and Complexity
+    - GCD LCM
+  - **02. Modular Arithmetic/**
+    - Modular Arithmetic Edge Cases and Optimization
+    - Modular Arithmetic Foundations and Invariants
+    - Modular Arithmetic Production Implementation and Complexity
+    - Modular Arithmetic
+  - **03. Prime Sieves/**
+    - Prime Sieves Edge Cases and Optimization
+    - Prime Sieves Foundations and Invariants
+    - Prime Sieves Production Implementation and Complexity
+    - Prime Sieves
+  - **04. Dirichlet Linear Sieve/**
+    - Dirichlet Linear Sieve Edge Cases and Optimization
+    - Dirichlet Linear Sieve Foundations and Invariants
+    - Dirichlet Linear Sieve Production Implementation and Complexity
+    - Dirichlet Linear Sieve
+  - **05. Fermat Euler/**
+    - Fermat Euler Edge Cases and Optimization
+    - Fermat Euler Foundations and Invariants
+    - Fermat Euler Production Implementation and Complexity
+    - Fermat Euler
+  - **06. CRT/**
+    - CRT Edge Cases and Optimization
+    - CRT Foundations and Invariants
+    - CRT Production Implementation and Complexity
+    - CRT
+  - **07. Extended Euclidean Modular Inverse/**
+    - Extended Euclidean Modular Inverse Edge Cases and Optimization
+    - Extended Euclidean Modular Inverse Foundations and Invariants
+    - Extended Euclidean Modular Inverse Production Implementation and Complexity
+    - Extended Euclidean Modular Inverse
+  - **08. Linear Diophantine/**
+    - Linear Diophantine Edge Cases and Optimization
+    - Linear Diophantine Foundations and Invariants
+    - Linear Diophantine Production Implementation and Complexity
+    - Linear Diophantine
+  - **09. Miller Rabin Primality/**
+    - Miller Rabin Primality Edge Cases and Optimization
+    - Miller Rabin Primality Foundations and Invariants
+    - Miller Rabin Primality Production Implementation and Complexity
+    - Miller Rabin Primality
+  - **10. Pollard Rho Factorization/**
+    - Pollard Rho Factorization Edge Cases and Optimization
+    - Pollard Rho Factorization Foundations and Invariants
+    - Pollard Rho Factorization Production Implementation and Complexity
+    - Pollard Rho Factorization
+  - **11. Matrix Exponentiation/**
+    - Matrix Exponentiation Edge Cases and Optimization
+    - Matrix Exponentiation Foundations and Invariants
+    - Matrix Exponentiation Production Implementation and Complexity
+    - Matrix Exponentiation
+  - **12. Discrete Log BSGS/**
+    - Discrete Log BSGS Edge Cases and Optimization
+    - Discrete Log BSGS Foundations and Invariants
+    - Discrete Log BSGS Production Implementation and Complexity
+    - Discrete Log BSGS
+  - **13. Primitive Root Discrete Root/**
+    - Primitive Root Discrete Root Edge Cases and Optimization
+    - Primitive Root Discrete Root Foundations and Invariants
+    - Primitive Root Discrete Root Production Implementation and Complexity
+    - Primitive Root Discrete Root
+  - **14. Tonelli Shanks/**
+    - Tonelli Shanks Edge Cases and Optimization
+    - Tonelli Shanks Foundations and Invariants
+    - Tonelli Shanks Production Implementation and Complexity
+    - Tonelli Shanks
+  - **15. NTT/**
+    - NTT Edge Cases and Optimization
+    - NTT Foundations and Invariants
+    - NTT Production Implementation and Complexity
+    - NTT
+  - **16. Montgomery Multiplication/**
+    - Montgomery Multiplication Edge Cases and Optimization
+    - Montgomery Multiplication Foundations and Invariants
+    - Montgomery Multiplication Production Implementation and Complexity
+    - Montgomery Multiplication
+  - **17. Garner Algorithm/**
+    - Garner Algorithm Edge Cases and Optimization
+    - Garner Algorithm Foundations and Invariants
+    - Garner Algorithm Production Implementation and Complexity
+    - Garner Algorithm
+  - **18. Continued Fractions/**
+    - Continued Fractions Edge Cases and Optimization
+    - Continued Fractions Foundations and Invariants
+    - Continued Fractions Production Implementation and Complexity
+    - Continued Fractions
+  - **19. Gaussian Elimination/**
+    - Gaussian Elimination Edge Cases and Optimization
+    - Gaussian Elimination Foundations and Invariants
+    - Gaussian Elimination Production Implementation and Complexity
+    - Gaussian Elimination
+  - **20. Matrix Determinant/**
+    - Matrix Determinant Edge Cases and Optimization
+    - Matrix Determinant Foundations and Invariants
+    - Matrix Determinant Production Implementation and Complexity
+    - Matrix Determinant
+  - **21. Matrix Rank/**
+    - Matrix Rank Edge Cases and Optimization
+    - Matrix Rank Foundations and Invariants
+    - Matrix Rank Production Implementation and Complexity
+    - Matrix Rank
+  - **22. Polynomial Operations/**
+    - Polynomial Operations Edge Cases and Optimization
+    - Polynomial Operations Foundations and Invariants
+    - Polynomial Operations Production Implementation and Complexity
+    - Polynomial Operations
+  - **23. Binomial Coefficients/**
+    - Binomial Coefficients Edge Cases and Optimization
+    - Binomial Coefficients Foundations and Invariants
+    - Binomial Coefficients Production Implementation and Complexity
+    - Binomial Coefficients
+  - **24. Lucas Theorem/**
+    - Lucas Theorem Edge Cases and Optimization
+    - Lucas Theorem Foundations and Invariants
+    - Lucas Theorem Production Implementation and Complexity
+    - Lucas Theorem
+  - **25. Catalan Numbers/**
+    - Catalan Numbers Edge Cases and Optimization
+    - Catalan Numbers Foundations and Invariants
+    - Catalan Numbers Production Implementation and Complexity
+    - Catalan Numbers
+  - **26. Inclusion Exclusion/**
+    - Inclusion Exclusion Edge Cases and Optimization
+    - Inclusion Exclusion Foundations and Invariants
+    - Inclusion Exclusion Production Implementation and Complexity
+    - Inclusion Exclusion
+  - **27. Burnside Polya/**
+    - Burnside Polya Edge Cases and Optimization
+    - Burnside Polya Foundations and Invariants
+    - Burnside Polya Production Implementation and Complexity
+    - Burnside Polya
+  - **28. Stars and Bars/**
+    - Stars and Bars Edge Cases and Optimization
+    - Stars and Bars Foundations and Invariants
+    - Stars and Bars Production Implementation and Complexity
+    - Stars and Bars
+  - **29. Binary Exponentiation/**
+    - Binary Exponentiation Edge Cases and Optimization
+    - Binary Exponentiation Foundations and Invariants
+    - Binary Exponentiation Production Implementation and Complexity
+    - Binary Exponentiation
+  - **30. Bigint Arithmetic/**
+    - Bigint Arithmetic Edge Cases and Optimization
+    - Bigint Arithmetic Foundations and Invariants
+    - Bigint Arithmetic Production Implementation and Complexity
+    - Bigint Arithmetic
+  - **31. Divisor Functions/**
+    - Divisor Functions Edge Cases and Optimization
+    - Divisor Functions Foundations and Invariants
+    - Divisor Functions Production Implementation and Complexity
+    - Divisor Functions
+  - **32. Mobius Inversion/**
+    - Mobius Inversion Edge Cases and Optimization
+    - Mobius Inversion Foundations and Invariants
+    - Mobius Inversion Production Implementation and Complexity
+    - Mobius Inversion
+  - **33. Factorial Mod P/**
+    - Factorial Mod P Edge Cases and Optimization
+    - Factorial Mod P Foundations and Invariants
+    - Factorial Mod P Production Implementation and Complexity
+    - Factorial Mod P
+  - **34. Fibonacci Numbers/**
+    - Fibonacci Numbers Edge Cases and Optimization
+    - Fibonacci Numbers Foundations and Invariants
+    - Fibonacci Numbers Production Implementation and Complexity
+    - Fibonacci Numbers
+  - **35. Simpson Integration/**
+    - Simpson Integration Edge Cases and Optimization
+    - Simpson Integration Foundations and Invariants
+    - Simpson Integration Production Implementation and Complexity
+    - Simpson Integration
+  - Number Theory
+- **11. Computational Geometry/**
+  - **01. Convex Hull/**
+    - Convex Hull Edge Cases and Optimization
+    - Convex Hull Foundations and Invariants
+    - Convex Hull Production Implementation and Complexity
+    - Convex Hull
+  - **02. Line Intersection/**
+    - Line Intersection Edge Cases and Optimization
+    - Line Intersection Foundations and Invariants
+    - Line Intersection Production Implementation and Complexity
+    - Line Intersection
+  - **03. Point in Polygon/**
+    - Point in Polygon Edge Cases and Optimization
+    - Point in Polygon Foundations and Invariants
+    - Point in Polygon Production Implementation and Complexity
+    - Point in Polygon
+  - **04. Kd Tree/**
+    - Kd Tree Edge Cases and Optimization
+    - Kd Tree Foundations and Invariants
+    - Kd Tree Production Implementation and Complexity
+    - Kd Tree
+  - **05. Sweep Line/**
+    - Sweep Line Edge Cases and Optimization
+    - Sweep Line Foundations and Invariants
+    - Sweep Line Production Implementation and Complexity
+    - Sweep Line
+  - **06. Rotating Calipers/**
+    - Rotating Calipers Edge Cases and Optimization
+    - Rotating Calipers Foundations and Invariants
+    - Rotating Calipers Production Implementation and Complexity
+    - Rotating Calipers
+  - **07. Closest Pair of Points/**
+    - Closest Pair of Points Edge Cases and Optimization
+    - Closest Pair of Points Foundations and Invariants
+    - Closest Pair of Points Production Implementation and Complexity
+    - Closest Pair of Points
+  - **08. Minimum Enclosing Circle/**
+    - Minimum Enclosing Circle Edge Cases and Optimization
+    - Minimum Enclosing Circle Foundations and Invariants
+    - Minimum Enclosing Circle Production Implementation and Complexity
+    - Minimum Enclosing Circle
+  - **09. Picks Theorem/**
+    - Picks Theorem Edge Cases and Optimization
+    - Picks Theorem Foundations and Invariants
+    - Picks Theorem Production Implementation and Complexity
+    - Picks Theorem
+  - **10. Minkowski Sum/**
+    - Minkowski Sum Edge Cases and Optimization
+    - Minkowski Sum Foundations and Invariants
+    - Minkowski Sum Production Implementation and Complexity
+    - Minkowski Sum
+  - **11. Voronoi Delaunay/**
+    - Voronoi Delaunay Edge Cases and Optimization
+    - Voronoi Delaunay Foundations and Invariants
+    - Voronoi Delaunay Production Implementation and Complexity
+    - Voronoi Delaunay
+  - **12. Half Plane Intersection/**
+    - Half Plane Intersection Edge Cases and Optimization
+    - Half Plane Intersection Foundations and Invariants
+    - Half Plane Intersection Production Implementation and Complexity
+    - Half Plane Intersection
+  - **13. Circle Line Intersection/**
+    - Circle Line Intersection Edge Cases and Optimization
+    - Circle Line Intersection Foundations and Invariants
+    - Circle Line Intersection Production Implementation and Complexity
+    - Circle Line Intersection
+  - **14. Circle Circle Intersection/**
+    - Circle Circle Intersection Edge Cases and Optimization
+    - Circle Circle Intersection Foundations and Invariants
+    - Circle Circle Intersection Production Implementation and Complexity
+    - Circle Circle Intersection
+  - **15. Circle Tangents/**
+    - Circle Tangents Edge Cases and Optimization
+    - Circle Tangents Foundations and Invariants
+    - Circle Tangents Production Implementation and Complexity
+    - Circle Tangents
+  - **16. Manhattan Chebyshev/**
+    - Manhattan Chebyshev Edge Cases and Optimization
+    - Manhattan Chebyshev Foundations and Invariants
+    - Manhattan Chebyshev Production Implementation and Complexity
+    - Manhattan Chebyshev
+  - Computational Geometry
+- **12. Randomized Algorithms/**
+  - **01. Reservoir Sampling/**
+    - Reservoir Sampling Edge Cases and Optimization
+    - Reservoir Sampling Foundations and Invariants
+    - Reservoir Sampling Production Implementation and Complexity
+    - Reservoir Sampling
+  - **02. Minhash/**
+    - Minhash Edge Cases and Optimization
+    - Minhash Foundations and Invariants
+    - Minhash Production Implementation and Complexity
+    - Minhash
+  - **03. Monte Carlo Las Vegas/**
+    - Monte Carlo Las Vegas Edge Cases and Optimization
+    - Monte Carlo Las Vegas Foundations and Invariants
+    - Monte Carlo Las Vegas Production Implementation and Complexity
+    - Monte Carlo Las Vegas
+  - **04. Treap/**
+    - Treap Edge Cases and Optimization
+    - Treap Foundations and Invariants
+    - Treap Production Implementation and Complexity
+    - Treap
+  - **05. Randomized Quicksort/**
+    - Randomized Quicksort Edge Cases and Optimization
+    - Randomized Quicksort Foundations and Invariants
+    - Randomized Quicksort Production Implementation and Complexity
+    - Randomized Quicksort
+  - **06. Quickselect Kth Order Statistic/**
+    - Quickselect Kth Order Statistic Edge Cases and Optimization
+    - Quickselect Kth Order Statistic Foundations and Invariants
+    - Quickselect Kth Order Statistic Production Implementation and Complexity
+    - Quickselect Kth Order Statistic
+  - **07. Simulated Annealing/**
+    - Simulated Annealing Edge Cases and Optimization
+    - Simulated Annealing Foundations and Invariants
+    - Simulated Annealing Production Implementation and Complexity
+    - Simulated Annealing
+  - **08. Misra Gries Heavy Hitters/**
+    - Misra Gries Heavy Hitters Edge Cases and Optimization
+    - Misra Gries Heavy Hitters Foundations and Invariants
+    - Misra Gries Heavy Hitters Production Implementation and Complexity
+    - Misra Gries Heavy Hitters
+  - **09. T Digest Quantiles/**
+    - T Digest Quantiles Edge Cases and Optimization
+    - T Digest Quantiles Foundations and Invariants
+    - T Digest Quantiles Production Implementation and Complexity
+    - T Digest Quantiles
+  - **10. Locality Sensitive Hashing/**
+    - Locality Sensitive Hashing Edge Cases and Optimization
+    - Locality Sensitive Hashing Foundations and Invariants
+    - Locality Sensitive Hashing Production Implementation and Complexity
+    - Locality Sensitive Hashing
+  - **11. Space Saving Algorithm/**
+    - Space Saving Algorithm Edge Cases and Optimization
+    - Space Saving Algorithm Foundations and Invariants
+    - Space Saving Algorithm Production Implementation and Complexity
+    - Space Saving Algorithm
+  - Randomized Algorithms
+- **13. Parallel Algorithms/**
+  - **01. Models PRAM Work Span/**
+    - Models PRAM Work Span Edge Cases and Optimization
+    - Models PRAM Work Span Foundations and Invariants
+    - Models PRAM Work Span Production Implementation and Complexity
+    - Models PRAM Work Span
+  - **02. Parallel Prefix Sum Scan/**
+    - Parallel Prefix Sum Scan Edge Cases and Optimization
+    - Parallel Prefix Sum Scan Foundations and Invariants
+    - Parallel Prefix Sum Scan Production Implementation and Complexity
+    - Parallel Prefix Sum Scan
+  - **03. Parallel Sorting and Merging/**
+    - Parallel Sorting and Merging Edge Cases and Optimization
+    - Parallel Sorting and Merging Foundations and Invariants
+    - Parallel Sorting and Merging Production Implementation and Complexity
+    - Parallel Sorting and Merging
+  - **04. Parallel Reduce and Map/**
+    - Parallel Reduce and Map Edge Cases and Optimization
+    - Parallel Reduce and Map Foundations and Invariants
+    - Parallel Reduce and Map Production Implementation and Complexity
+    - Parallel Reduce and Map
+  - **05. Parallel Graph BFS/**
+    - Parallel Graph BFS Edge Cases and Optimization
+    - Parallel Graph BFS Foundations and Invariants
+    - Parallel Graph BFS Production Implementation and Complexity
+    - Parallel Graph BFS
+  - **06. Map Reduce Patterns/**
+    - Map Reduce Patterns Edge Cases and Optimization
+    - Map Reduce Patterns Foundations and Invariants
+    - Map Reduce Patterns Production Implementation and Complexity
+    - Map Reduce Patterns
+  - **07. Fork Join and Work Stealing/**
+    - Fork Join and Work Stealing Edge Cases and Optimization
+    - Fork Join and Work Stealing Foundations and Invariants
+    - Fork Join and Work Stealing Production Implementation and Complexity
+    - Fork Join and Work Stealing
+  - Parallel Algorithms
+- **14. External Memory and Cache Aware/**
+  - **01. The IO Model/**
+    - The IO Model Edge Cases and Optimization
+    - The IO Model Foundations and Invariants
+    - The IO Model Production Implementation and Complexity
+    - The IO Model
+  - **02. Cache Oblivious Algorithms/**
+    - Cache Oblivious Algorithms Edge Cases and Optimization
+    - Cache Oblivious Algorithms Foundations and Invariants
+    - Cache Oblivious Algorithms Production Implementation and Complexity
+    - Cache Oblivious Algorithms
+  - **03. External Sorting/**
+    - External Sorting Edge Cases and Optimization
+    - External Sorting Foundations and Invariants
+    - External Sorting Production Implementation and Complexity
+    - External Sorting
+  - **04. B Tree IO Analysis/**
+    - B Tree IO Analysis Edge Cases and Optimization
+    - B Tree IO Analysis Foundations and Invariants
+    - B Tree IO Analysis Production Implementation and Complexity
+    - B Tree IO Analysis
+  - **05. Cache Aware Data Layout/**
+    - Cache Aware Data Layout Edge Cases and Optimization
+    - Cache Aware Data Layout Foundations and Invariants
+    - Cache Aware Data Layout Production Implementation and Complexity
+    - Cache Aware Data Layout
+  - External Memory and Cache Aware
+- **15. Online Algorithms/**
+  - **01. Competitive Analysis/**
+    - Competitive Analysis Edge Cases and Optimization
+    - Competitive Analysis Foundations and Invariants
+    - Competitive Analysis Production Implementation and Complexity
+    - Competitive Analysis
+  - **02. Ski Rental and Rent or Buy/**
+    - Ski Rental and Rent or Buy Edge Cases and Optimization
+    - Ski Rental and Rent or Buy Foundations and Invariants
+    - Ski Rental and Rent or Buy Production Implementation and Complexity
+    - Ski Rental and Rent or Buy
+  - **03. Paging and Caching Theory/**
+    - Paging and Caching Theory Edge Cases and Optimization
+    - Paging and Caching Theory Foundations and Invariants
+    - Paging and Caching Theory Production Implementation and Complexity
+    - Paging and Caching Theory
+  - **04. K Server Problem/**
+    - K Server Problem Edge Cases and Optimization
+    - K Server Problem Foundations and Invariants
+    - K Server Problem Production Implementation and Complexity
+    - K Server Problem
+  - **05. Online Scheduling and Load Balancing/**
+    - Online Scheduling and Load Balancing Edge Cases and Optimization
+    - Online Scheduling and Load Balancing Foundations and Invariants
+    - Online Scheduling and Load Balancing Production Implementation and Complexity
+    - Online Scheduling and Load Balancing
+  - Online Algorithms
+- **16. Algorithmic Patterns & Techniques/**
+  - **01. Two Pointers/**
+    - Container With Most Water (Greedy Wall Convergence)
+    - Opposite Direction Converging Two Pointers (Left and Right)
+    - Same Direction Fast and Slow Two Pointers
+    - Three Sum Triplet Search (Sorting + Inward Two Pointers)
+    - Trapping Rain Water (Two Pointers Max-Height Traversal)
+    - Two Pointers Paradigm and Search Space Reduction
+    - Two Pointers
+    - Two Sum on Sorted Array (O(N) Optimal Scan)
+    - Two-Pointer In-Place Array Partitioning and QuickSort
+    - Valid Palindrome Verification with Pointers
+  - **02. Sliding Window/**
+    - Fixed-Size Sliding Window (Running Aggregation)
+    - Longest Substring Without Repeating Characters (Set Window)
+    - Minimum Window Substring Algorithm (Character Match Counters)
+    - Sliding Window Distinct Elements Count in Size K
+    - Sliding Window Paradigm and Amortized O(1) Step Invariants
+    - Sliding Window
+    - Subarray Product Less Than K (Counting Valid Windows)
+    - Variable-Size Dynamic Sliding Window (Expand-Contract)
+  - **03. Prefix Sums Difference Arrays/**
+    - 1D Prefix Sums Range Query (O(1) Interval Sums)
+    - 2D Difference Array (Grid Boundary Updates)
+    - 2D Matrix Prefix Sums (Inclusion-Exclusion Rectangular Queries)
+    - Continuous Subarray Sum (Modulo Prefix Tracking)
+    - Difference Array Range Update (O(1) Batch Range Addition)
+    - Prefix Sums Difference Arrays
+    - Range XOR Prefix Queries (Bitwise Reversibility)
+    - Subarray Sum Equals K (Prefix Sum Frequency Map)
+  - **04. Monotonic Stack/**
+    - Daily Temperatures and Stock Span Monotonic Decreasing Stack
+    - Largest Rectangle in Histogram (Single-Pass O(N) Stack)
+    - Maximal Rectangle in 2D Binary Matrix
+    - Monotonic Stack Invariants (Strictly Increasing vs Decreasing)
+    - Monotonic Stack
+    - Next Greater Element (NGE) Linear Scan
+    - Next Smaller Element (NSE) and Previous Smaller Element
+    - Previous Greater Element (PGE) and Boundary Expansion
+    - Trapping Rain Water using Monotonic Stack
+  - **05. Monotonic Queue/**
+    - Constrained Subsequence Sum (Sliding Window DP with Monotonic Queue)
+    - Jump Game VI DP Optimization via Monotonic Queue
+    - Monotonic Queue Invariants and Candidate Extrema Maintenance
+    - Monotonic Queue
+    - Shortest Subarray with Sum at Least K (Monotonic Prefix Queue)
+    - Sliding Window Maximum and Minimum in O(N)
+  - **06. Floyd Cycle Detection/**
+    - Brent Cycle Detection Algorithm (Teleporting Hare)
+    - Calculate Linked List Cycle Length
+    - Detect Cycle in Singly Linked List (Fast-Slow Pointers)
+    - Find Cycle Entry Point in Linked List
+    - Find Duplicate Number in Array (Cycle Pointer Indirection)
+    - Floyd Cycle Detection
+    - Floyd Tortoise and Hare Cycle Detection Proof (2(F+a) = F+a+kC)
+    - Happy Number Cycle Detection (State Graph Cycles)
+  - **07. Mex/**
+    - First Missing Positive Algorithm (O(N) Time and O(1) Space)
+    - In-Place Cyclic Sort for Mex (Value-to-Index Mapping)
+    - Mex Query on Dynamic Array via Segment Tree
+    - Mex in Sprague-Grundy Game Theory (Nim-Value Transitions)
+    - Mex
+    - Minimum Excluded Value (Mex) Definition and Axioms
+    - Subarray Mex Computation and Frequency Counting
+  - Algorithmic Patterns & Techniques
+- Algorithms

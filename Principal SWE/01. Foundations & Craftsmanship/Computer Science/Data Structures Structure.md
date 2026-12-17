@@ -1,0 +1,1130 @@
+# Data Structures Structure
+
+- **01. Introduction to DSA/**
+  - **01. Philosophy & Abstraction/**
+    - Abstract Data Types (ADT) vs Concrete Data Structures
+    - DSA Core Philosophy (Algorithms + Data Structures = Programs)
+    - Declarative Data Modeling vs Imperative Control Flow
+    - Information Hiding, Encapsulation, and Interface Boundaries
+    - Mathematical Induction and Invariant Proofs in DSA
+    - Philosophy & Abstraction
+  - **02. Hardware & Memory Topology/**
+    - CPU Branch Prediction, Pipeline Hazards, and Speculative Execution
+    - Contiguous Memory vs Pointer-Chasing Data Topologies
+    - Hardware & Memory Topology
+    - Memory Hierarchy, Cache Lines, and Data Locality
+    - NUMA Nodes, Memory Busses, and Multi-Socket Latency
+    - SIMD Vector Lanes and Data-Parallel Hardware Alignment
+    - The RAM Model vs Modern Hardware Realities
+    - Virtual Memory, Page Tables, TLB Misses, and Huge Pages
+  - **03. Trade-offs & Bounds/**
+    - Algorithmic Efficiency Bounds (Time, Space, and IO Complexity)
+    - Amortized Analysis Frameworks (Aggregate, Banker's, and Potential Method)
+    - External Memory Model and I-O Complexity (Disk & Network Transfers)
+    - Space Amplification, Write Amplification, and Read Amplification (RUM Conjecture)
+    - Time vs Space vs Engineering Simplicity Trade-offs
+    - Trade-offs & Bounds
+    - Worst-Case, Average-Case, and Tail Latency (P99) Intuition
+  - **04. Data Structure Taxonomy/**
+    - Bounded vs Unbounded and Concurrent Topologies
+    - Data Structure Taxonomy
+    - Deterministic vs Probabilistic Data Structures
+    - Homogeneous vs Heterogeneous Memory Containers
+    - Linear vs Non-Linear Data Structure Topologies
+    - Mutable vs Immutable and Persistent Data Structures
+    - Static vs Dynamic Memory Allocation in Data Structures
+  - **05. Selection & Architecture/**
+    - Access Pattern Profiling (Read-Heavy, Write-Heavy, Scan-Heavy)
+    - Concurrency and Thread-Safety in Data Structures
+    - Data Structure Evolution and Zero-Downtime Migration Patterns
+    - In-Memory Layouts vs Serialization and Wire Formats
+    - Introduction to DSA Real-World Applications and Systems Architecture
+    - Selection & Architecture
+    - Workload-Driven Data Structure Selection Framework
+  - Introduction to DSA
+- **02. Programming Fundamentals/**
+  - **01. Language Syntax/**
+    - Language Syntax
+    - Syntax, Grammars, and AST Representations in Language Execution
+    - Type Systems, Soundness, and Memory Safety (Static vs Dynamic)
+    - Value Semantics vs Reference Semantics & Object Aliasing
+  - **02. Pseudo Code/**
+    - Formal Algorithmic Specifications and CLRS Conventions
+    - Loop Invariants, Preconditions, Postconditions, and Hoare Logic
+    - Pseudo Code
+    - State Transition Systems and Operational Semantics
+  - **03. Control Structures/**
+    - Branch Prediction, Speculative Execution, and Pipeline Hazards
+    - Control Structures
+    - Iteration, Call Stacks, and Activation Records
+    - Recursion Mechanics, Tail Call Optimization (TCO), and Trampolines
+  - **04. Functions/**
+    - Calling Conventions, ABIs, and Register Allocation
+    - First-Class Functions, Closures, and Lexical Environments
+    - Functions
+    - Pure Functions, Side Effects, Reentrancy, and Thread Safety
+  - **05. Oop Basics/**
+    - Encapsulation, Composition vs Inheritance, and Memory Locality
+    - Object Memory Layout, Virtual Method Tables (vtables), and Dynamic Dispatch
+    - Oop Basics
+    - Polymorphism Models (Ad-hoc, Parametric Generics, Subtyping)
+  - Programming Fundamentals
+- **03. What Are Data Structures/**
+  - **01. Core Anatomy & Representation/**
+    - Core Anatomy & Representation
+    - Data Structure Formal Mathematical Model (Sets, States, Transitions)
+    - Endianness, Byte Ordering, and Cross-Platform Data Representation
+    - Physical Memory Representation (Bits, Bytes, Alignment, Padding)
+    - Primitive Types vs Composite Data Structures (Product & Sum Types)
+    - Struct Field Alignment, Packing, and Padding Economics
+    - Tagged Unions, Algebraic Data Types, and Polymorphic Memory Layouts
+  - **02. Abstract Data Types vs Concrete Realizations/**
+    - ADT Specifications, Formal Invariants, and Axioms
+    - Abstract Data Types vs Concrete Realizations
+    - Contract-Driven Design and Interface Signatures in Systems Languages
+    - Liskov Substitution and Subtyping in Data Structure Realizations
+    - Multiple Concrete Implementations of Single ADTs (e.g. List, Map, Queue)
+    - Separation of Interface from Physical Realization
+  - **03. Taxonomy & Topologies/**
+    - Associative Key-Value and Content-Addressable Topologies
+    - Contiguous vs Node-Based Linked Topologies
+    - Hierarchical Tree Topologies vs Cyclic Graph Networks
+    - Multi-Dimensional Spatial and Geometric Topologies
+    - Streaming and Time-Series Append-Only Topologies
+    - Taxonomy & Topologies
+  - **04. Memory & Object Lifecycle/**
+    - Custom Memory Arenas, Bump Allocators, and Object Pools
+    - Dynamic Memory Allocation (malloc, brk, mmap) and Free Lists
+    - Garbage Collection Topologies (Tracing, Generational, Reference Counting)
+    - Manual Memory Management, RAII, and Rust Ownership Models
+    - Memory & Object Lifecycle
+    - Memory Leaks, Dangling Pointers, and Use-After-Free Vulnerabilities
+    - Stack vs Heap vs Static Memory Lifetime Mechanics
+  - **05. Formal Invariants & Correctness Proofs/**
+    - Class Invariants and Structural Integrity Validation
+    - Formal Invariants & Correctness Proofs
+    - Inductive Invariants for Recursive Data Structures
+    - Linearizability, Sequential Consistency, and Concurrency Invariants
+    - Preconditions, Postconditions, and Hoare Logic in Data Structures
+  - What Are Data Structures
+- **04. Why Are Data Structures Important/**
+  - **01. Algorithmic Efficiency & Scaling/**
+    - Algorithmic Complexity Attacks and Worst-Case Denial of Service
+    - Algorithmic Efficiency & Scaling
+    - Asymptotic Scaling and Non-Linear Dominance at Web Scale
+    - Order of Growth Cliffs (O(1) to O(N²)) in Production Outages
+    - Space Amplification and Memory Saturation Economics
+    - Theoretical Bounds vs Real-World Constant Factors and Hardware Reality
+  - **02. Hardware Symbiosis & Cache Efficiency/**
+    - CPU Cache Hierarchies, Cache Lines, and Mechanical Sympathy
+    - Data Structure Alignment, False Sharing, and Cache Contention
+    - Data-Oriented Design (DOD) vs Object-Oriented Polymorphism
+    - Hardware Prefetcher Optimization and Stride Access Patterns
+    - Hardware Symbiosis & Cache Efficiency
+    - Memory Bandwidth Saturation vs Compute Bound Bottlenecks
+    - Spatial and Temporal Locality in Data Layouts (Contiguous vs Pointer-Chasing)
+  - **03. System Reliability & Production SLAs/**
+    - Backpressure, Bounded Capacities, and Graceful Degradation
+    - Concurrent Contention, Lock Granularity, and Scalability Bottlenecks
+    - Fail-Fast Invariant Checks and Crash-Only Software Principles
+    - Memory Fragmentation, Garbage Collection Pressure, and Heap Exhaustion
+    - System Reliability & Production SLAs
+    - Tail Latency Amplification in Distributed Microservices
+    - Worst-Case Latency, Jitter, and P99-P999 SLA Protection
+  - **04. Production Architectural Case Studies/**
+    - Distributed Routing, Membership, and Caching Topologies (Consistent Hashing & Skip Lists)
+    - Graph Databases vs Relational Joins for Social Network Traversals
+    - High-Frequency Trading (HFT) Order Books and Zero-Allocation Ring Buffers
+    - Kernel Scheduling and Event Loops (Linux CFS Red-Black Trees & Ring Buffers)
+    - Production Architectural Case Studies
+    - Search Engine Inverted Indexes and Bitmap Postings Lists
+    - Storage Engine Trade-offs (B-Trees vs LSM-Trees in Databases)
+  - **05. Cloud Economics & Infrastructure Cost/**
+    - Carbon Footprint, CPU Energy Consumption, and Algorithmic Green Computing
+    - Cloud Economics & Infrastructure Cost
+    - Egress Bandwidth and Data Serialization Compactness (Protobuf, FlatBuffers)
+    - RAM Footprint vs Cloud Instance Fleet Cost (FinOps in Data Structures)
+    - Write Amplification and SSD Flash Memory Wear-Out Economics
+  - Why Are Data Structures Important
+- **05. Array/**
+  - **01. Static Array/**
+    - Array Access and Indexing Mechanics
+    - Array Address Space Layout Randomization (ASLR) and Stack Protection
+    - Array Bounds Checking Elimination (BCE) Compiler Optimization
+    - Array Data-Oriented Design (DOD) and Cache Line Utilization
+    - Array Memory Alignment, Cache Line Striding, and False Sharing
+    - Array Memory Copy (SIMD rep movsq and memmove)
+    - Array Memory Layout and Pointer Arithmetic
+    - Static Array Append and Fixed-Capacity Overflow Invariant
+    - Static Array Branchless Binary Search (cmov and BCE Optimization)
+    - Static Array Delete Fast (Unordered Swap-and-Pop in Fixed Buffer)
+    - Static Array Delete at Index (Fixed Buffer Left Shift)
+    - Static Array Insert at Index (Fixed Buffer Right Shift)
+    - Static Array SIMD Vectorized Linear Scan (AVX-512 Equality Matching)
+    - Static Array
+    - Structure of Arrays (SoA) vs Array of Structures (AoS)
+    - Variable-Length Arrays (VLA) vs Fixed Stack Allocation
+  - **02. Dynamic Array/**
+    - Array Append and Dynamic Capacity Allocation
+    - Array Clear and Logical vs Physical Truncation
+    - Array Geometric Growth Policies (1.5x vs 2.0x Amortization)
+    - Array Memory Leaks and Garbage Collection Truncation
+    - Array Pre-Allocation and Capacity Hints
+    - Array Push and Pop (LIFO Dynamic Stack Operations)
+    - Array Shrink-to-Fit and Memory Compaction
+    - Dynamic Array Allocator Arena Integration (jemalloc, TCMalloc)
+    - Dynamic Array Append and Reallocation Mechanics
+    - Dynamic Array Delete Fast (Unordered Swap-and-Pop + GC Element Nulling)
+    - Dynamic Array Delete at Index (Order-Preserving Shift + GC Loitering Zeroing)
+    - Dynamic Array In-Place Partitioning (Reallocation-Safe Lomuto & Hoare)
+    - Dynamic Array Insert at Index (Reallocation + Memory Shift)
+    - Dynamic Array Slicing, Windows, and 3-Index Capacity Boundaries
+    - Dynamic Array
+  - **03. Circular Buffer Array/**
+    - Circular Buffer Array
+    - Circular Buffer Dequeue and Head Advancement Operations
+    - Circular Buffer Dynamic Geometric Resizing and Linear Unwrapping
+    - Circular Buffer Enqueue and Tail Wraparound Operations
+    - Circular Buffer Overwrite and Head-Tail Pointer Invariants
+    - Circular Buffer Peek and Contiguous Two-Slice Memory Views
+    - Circular Ring Buffer Array Indexing (Bitwise AND Masking)
+    - Disruptor Ring Buffer Pattern (Cache Line Padded Sequence Tracking)
+    - Single-Producer Single-Consumer (SPSC) Lock-Free Array Ring Buffer
+  - **04. 2D & Multidimensional Array/**
+    - 2D & Multidimensional Array
+    - 3D Array Layout, Voxel Tensors, and Coordinate Flattening
+    - 3D Tensor Slicing, Sub-Volumes, and Dimensional Projections
+    - Blocked Z-Morton Order (Morton Space-Filling Curve) Matrix Layout
+    - Cache Locality, Row-Wise vs Column-Wise Traversal Prefetching
+    - Cache-Oblivious Matrix Multiplication and Tiling
+    - Contiguous Flat Buffers vs Jagged Arrays (Array of Pointers)
+    - Diagonal and Anti-Diagonal Matrix Traversals
+    - In-Place Matrix Transposition (Square vs Rectangular)
+    - Matrix 90-Degree In-Place Rotation (Transpose and Reverse)
+    - Matrix Sub-Grid Slicing and Window Striding Operations
+    - Row-Major vs Column-Major Layout and Memory Striding
+    - Spiral Matrix Traversal and Boundary Layer Peel
+  - **05. Sparse Matrix/**
+    - Compressed Sparse Row (CSR) and Compressed Sparse Column (CSC)
+    - Diagonal Format (DIA) and Banded Matrix Storage
+    - Sparse Matrix Coordinate List (COO) Representation
+    - Sparse Matrix Insertion, Value Mutation, and Transposition
+    - Sparse Matrix-Vector Multiplication (SpMV) Cache Optimization
+    - Sparse Matrix
+  - **06. Bit Array/**
+    - Bit Array (Packed Bitset Operations)
+    - Bit Array Bit-Range Slicing, Shift, and Clear Operations
+    - Bit Array
+    - Bitset Set Algebra (SIMD 64-Bit Word Operations)
+    - Bitwise Word-Level Parallelism and Population Count (POPCNT)
+    - Roaring Bitmaps and Run-Length Encoded (RLE) Hybrid Bitsets
+  - **07. Specialized System Arrays/**
+    - Gap Buffer (Text Editor Cursor Buffer)
+    - Gap Buffer Text Insertion, Deletion, and Cursor Movement Operations
+    - Hashed Array Tree (HAT) Cache-Friendly Flat Allocation
+    - Memory-Mapped Arrays (mmap Zero-Copy File IO)
+    - Non-Temporal Store Arrays (Direct-to-DRAM Streaming Stores)
+    - Specialized System Arrays
+    - Suffix Array and Longest Common Prefix (LCP) Array
+  - **08. Common Array Algorithms & Operations/**
+    - Array Deduplication on Sorted Buffers
+    - Array Filter and In-Place Two-Pointer Compaction
+    - Array Partitioning (Lomuto vs Hoare Partition)
+    - Array Reverse and In-Place 3-Reversal Rotation
+    - Array Search (Linear Scan vs Branchless Binary Search)
+    - Boyer-Moore Majority Vote In-Place Array Scan
+    - Common Array Algorithms & Operations
+    - Difference Array and Range Update Range Query (RURQ)
+    - Dutch National Flag 3-Way Array Partitioning
+    - Kadane's Algorithm for Maximum Subarray Sum
+    - Prefix Sum Array and Range Sum Queries
+    - Two-Pointer Sliding Window on Contiguous Buffers
+  - Array
+- **06. Linked Lists/**
+  - **01. Singly Linked List/**
+    - Forward Iterator Mechanics and Traversal Bounds
+    - Singly Linked List Delete Head and Tail Elements
+    - Singly Linked List Delete Node with O(1) Pointer Handle
+    - Singly Linked List Delete by Value (First Occurrence)
+    - Singly Linked List Dummy Sentinel Head Pattern
+    - Singly Linked List Insert at Head (O(1) Prepend)
+    - Singly Linked List Insert at Index (Order-Preserving)
+    - Singly Linked List Insert at Tail (O(1) with Tail Pointer)
+    - Singly Linked List Memory Layout and Pointer Chasing
+    - Singly Linked List Memory Overhead and Cache Miss Economics
+    - Singly Linked List Node Memory Layout and Heap Pointers
+    - Singly Linked List
+  - **02. Doubly Linked List/**
+    - Doubly Linked List Delete Operations (O(1) Node Removal)
+    - Doubly Linked List Insert Operations (Head, Tail, Before, After)
+    - Doubly Linked List O(1) Node Splice and Transfer
+    - Doubly Linked List Sentinel Nodes (Circular Dummy Invariant)
+    - Doubly Linked List and Bidirectional Links
+    - Doubly Linked List
+    - LRU Cache Eviction Policy using Doubly Linked List and Hash Map
+  - **03. Circular Linked List/**
+    - Circular Linked List Insert and Delete Operations
+    - Circular Linked List Round-Robin Scheduler Implementation
+    - Circular Linked List and Cyclic Looping Mechanics
+    - Circular Linked List and Ring Traversal
+    - Circular Linked List
+    - Josephus Problem and Cyclic Elimination Mechanics
+    - Splitting and Concatenating Circular Linked Lists
+  - **04. Intrusive Linked List/**
+    - Embedding Multiple Intrusive Lists in a Single Struct
+    - Intrusive Linked List (Linux Kernel list_head container_of)
+    - Intrusive Linked List Add, Remove, and Splice Operations
+    - Intrusive Linked List Architecture (Linux Kernel list_head)
+    - Intrusive Linked List
+    - Intrusive vs Non-Intrusive Zero-Allocation Performance Profiles
+    - Linux Kernel list_head Topology and container_of Macro
+  - **05. Unrolled Linked List/**
+    - Defragmentation and Node Merging in Unrolled Lists
+    - Unrolled Linked List (Cache Line Chunking)
+    - Unrolled Linked List Hybrid Cache Topology
+    - Unrolled Linked List Search and Node Traversal Operations
+    - Unrolled Linked List
+    - Unrolled List Element Insertion and Node Splitting Mechanics
+    - Unrolled Node Capacity and Cache Line Alignment (64-Byte Matching)
+  - **06. Skip List/**
+    - Lock-Free Concurrent Skip List (Java ConcurrentSkipListMap Mechanics)
+    - Skip List (Probabilistic Multi-Level Express Lanes)
+    - Skip List Delete and Level Adjustment Operations
+    - Skip List Probabilistic Express Towers and O(log N) Search
+    - Skip List Probabilistic Geometric Level Distribution
+    - Skip List Search, Insertion, and Predecessor Array Traversal
+    - Skip List
+  - **07. Common Linked List Algorithms & Operations/**
+    - Common Linked List Algorithms & Operations
+    - Detect and Break Loop in Linked List (Floyd Cycle Finding)
+    - Intersection of Two Linked Lists (Difference-in-Length vs Cycle)
+    - Linked List Reverse (Iterative 3-Pointer Algorithm)
+    - Linked List Reverse (Recursive Call Stack Unwinding)
+    - Merge K Sorted Linked Lists (Min-Heap vs Divide-and-Conquer)
+    - Merge Two Sorted Linked Lists (In-Place Pointer Splicing)
+    - Middle of Linked List (Fast and Slow Pointer Floyd Pattern)
+    - N-th Node from End (Two-Pointer Fixed-Gap Sliding Window)
+    - Palindrome Linked List Verification (In-Place Half Reverse)
+  - Linked Lists
+- **07. Queues/**
+  - **01. Linear FIFO Queue/**
+    - Linear FIFO Queue
+    - Queue Dequeue (Head Removal)
+    - Queue Empty and Full Invariant Conditions
+    - Queue Enqueue (Tail Insertion)
+    - Queue FIFO Invariants and State Transitions
+    - Queue Linked List Implementation
+    - Queue Peek (Front Element Inspection)
+    - Queue Underflow and Overflow Exceptions vs Non-Blocking Options
+    - Two-Stack FIFO Queue Implementation and Amortized O(1) Proof
+  - **02. Circular Queue/**
+    - Bounded Queue Backpressure and Drop Policies (Drop-Head vs Drop-Tail)
+    - Circular Queue Dequeue and Head Advancement Operations
+    - Circular Queue Enqueue and Tail Wraparound Operations
+    - Circular Queue Monotonic Sequence Number Indexing
+    - Circular Queue
+    - Queue Capacity Growth and Dynamic Resizing
+    - Queue Circular Array Buffer Implementation
+    - Queue Power-of-Two Bitwise Masking Indexing
+  - **03. Priority Queue/**
+    - Binary Heap Array Representation for Priority Queue
+    - D-ary Heap (4-ary) Priority Queue for Cache Optimization
+    - Indexed Priority Queue and O(log N) Decrease-Key Operation
+    - Priority Queue Dequeue (Heap Pop and Sift-Down Operation)
+    - Priority Queue Enqueue (Heap Push and Sift-Up Operation)
+    - Priority Queue Peek (O(1) Root Extrema Inspection)
+    - Priority Queue vs FIFO Queue Tradeoffs
+    - Priority Queue
+  - **04. Concurrent & Lock-Free Queue/**
+    - Bounded Blocking Queue (Condition Variables and Mutex Striping)
+    - Concurrent & Lock-Free Queue
+    - Lock-Free SPSC Ring Buffer Queue (Disruptor Pattern)
+    - Michael-Scott Lock-Free FIFO Queue (CAS on Head and Tail)
+    - Multi-Producer Multi-Consumer (MPMC) Queue (Atomic CAS)
+    - The ABA Problem and Hazard Pointers in Lock-Free Queues
+  - **05. Common Queue Algorithms & Operations/**
+    - Breadth-First Search (BFS) Traversal via FIFO Queue
+    - Common Queue Algorithms & Operations
+    - Level-Order Binary Tree Traversal using Queue
+    - Moving Average from Data Stream using Queue
+    - Shortest Path in Unweighted Graph via Queue
+  - Queues
+- **08. Stacks/**
+  - **01. Array-Based Stack/**
+    - Array-Based Stack Cache Locality and Vectorization
+    - Array-Based Stack
+    - Stack Dynamic Array Implementation
+    - Stack Frame Memory Allocation vs Heap Dynamic Arrays
+    - Stack LIFO Invariants and Call Frame Models
+    - Stack Overflow and Underflow Bounds Checking
+    - Stack Peek Operation (Top Element Inspection)
+    - Stack Pop (Top Removal with GC Zeroing)
+    - Stack Push (Top Insertion)
+  - **02. Linked List Stack/**
+    - Linked List Stack Memory Fragmentation and Free-List Recycling
+    - Linked List Stack Pop and Head Node Reclamation
+    - Linked List Stack Push and Head Node Allocation
+    - Linked List Stack
+    - Lock-Free Concurrent Stack (Treiber Stack with Atomic CAS)
+    - Stack Linked List Implementation
+  - **03. Min-Max Stack/**
+    - Min Stack and Max Stack with O(1) Auxiliary State
+    - Min-Max Stack Architecture (O(1) Extrema Queries)
+    - Min-Max Stack with Frequency Tracking
+    - Min-Max Stack
+    - Space-Optimized Min-Stack (Single-Value Delta Encoding)
+  - **04. Multi-Stack & Two Stacks/**
+    - K-Stacks in a Single Dynamic Array (Free-List Index Tracking)
+    - Multi-Stack & Two Stacks
+    - Queue Reconstruction via Double Inverted Stacks
+    - Two Stacks in a Single Array (Converging Tops)
+  - **05. Stack Parsing Applications/**
+    - Call Stack Frame Unwinding and Exception Handling Mechanics
+    - Infix to Postfix Conversion (Shunting-Yard Algorithm)
+    - Parentheses and Delimiter Matching Algorithm
+    - Postfix Expression Evaluation (Reverse Polish Notation)
+    - Stack Parsing Applications
+    - Syntax Abstract Syntax Tree (AST) Generation via Operator Stacks
+  - **06. Monotonic Stack Algorithms/**
+    - Largest Rectangle in Histogram (Monotonic Increasing Stack)
+    - Monotonic Stack Algorithms
+    - Monotonic Stack
+    - Next Greater Element and Previous Greater Element Patterns
+    - Trapping Rain Water via Monotonic Decreasing Stack
+  - **07. Common Stack Algorithms & Operations/**
+    - Binary Tree In-Order Iterative Traversal via Stack
+    - Browser Forward and Back History Navigation via Dual Stacks
+    - Common Stack Algorithms & Operations
+    - Depth-First Search (DFS) Iterative Traversal using Stack
+    - Valid Anagram and String Decode via Nested Stacks
+  - Stacks
+- **09. Deque/**
+  - **01. Circular Array Deque/**
+    - Circular Array Deque
+    - Circular Deque Dynamic Geometric Reallocation and Unwrapping
+    - Circular Deque Peek Front and Peek Back Operations
+    - Circular Deque Power-of-Two Bitwise Indexing for Head and Tail
+    - Deque Circular Array Buffer Implementation
+    - Deque Invariants and Double-Ended Contract
+    - Deque Push Back and Pop Back Operations
+    - Deque Push Front and Pop Front Operations
+  - **02. Chunked Block Deque/**
+    - Chunked Block Array Deque Architecture (std::deque)
+    - Chunked Block Deque Push, Pop, and Insert Operations
+    - Chunked Block Deque Random Access Offset Math (Map Index + Buffer Offset)
+    - Chunked Block Deque
+    - Deque Dynamic Resizing and Block Allocation
+    - std::deque Fixed-Size Buffer Map and Iterator Invalidation
+  - **03. Work-Stealing Deque/**
+    - Chase-Lev Work-Stealing Deque Lock-Free Algorithm
+    - Fork-Join Frameworks and Work Balancing via Bottom-Push and Top-Steal
+    - Work-Stealing Deque Architecture (Chase-Lev Algorithm)
+    - Work-Stealing Deque
+  - **04. Monotonic Deque Algorithms/**
+    - Monotonic Deque Algorithms
+    - Monotonic Deque
+    - Shortest Subarray with Sum at Least K via Monotonic Deque
+    - Sliding Window Maximum in O(N) via Monotonic Decreasing Deque
+  - **05. Common Deque Algorithms & Operations/**
+    - 0-1 BFS Shortest Path Algorithm using Deque
+    - Common Deque Algorithms & Operations
+    - Palindrome Verification using Double-Ended Queue
+  - Deque
+- **10. Hash Tables/**
+  - **01. Separate Chaining Hash Table/**
+    - Cache-Conscious Chaining (Unrolled Bucket Arrays)
+    - Hash Function Uniformity (MurmurHash3, xxHash, CityHash)
+    - Hash Table Memory Layout and Bucket Array
+    - Load Factor Thresholds and Rehashing Economics in Chaining
+    - Separate Chaining Architecture and Bucket Array Topology
+    - Separate Chaining Deletion and Key Unlinking Operations
+    - Separate Chaining Hash Table
+    - Separate Chaining Insertion and Collision Resolution
+    - Separate Chaining Search and Get Operations
+    - Separate Chaining Treeification Threshold (Java 8 Red-Black Tree)
+  - **02. Open Addressing Hash Table/**
+    - Double Hashing Collision Resolution
+    - Linear Probing Collision Resolution and Cluster Formation
+    - Open Addressing Hash Table
+    - Open Addressing Insert and Put Operations
+    - Open Addressing Lookup and Get Operations
+    - Open Addressing and Flat Array Storage Invariants
+    - Primary and Secondary Clustering in Open Addressing
+    - Quadratic Probing Mechanics and Secondary Clustering
+    - Tombstone Garbage Collection and Probing Chain Compaction
+    - Tombstone Markers and Lazy Deletion in Open Addressing
+  - **03. Robin Hood Hash Table/**
+    - Backward-Shift Deletion in Robin Hood Hashing (Eliminating Tombstones)
+    - Probe Sequence Length (PSL) Variance Reduction Proof
+    - Robin Hood Hash Table
+    - Robin Hood Hashing and Probe Sequence Length (PSL)
+    - Robin Hood Search and Probe Count Operations
+  - **04. Cuckoo Hash Table/**
+    - Cuckoo Graph Cycles, Stash Mechanics, and Rehash Triggers
+    - Cuckoo Hash Table Lookup, Insert, and Eviction Kicking Operations
+    - Cuckoo Hash Table
+    - Cuckoo Hashing Two-Way Choice and Power of Two Choices
+    - Cuckoo Hashing and Dual-Hash O(1) Worst-Case Lookups
+  - **05. Swiss Table (SIMD Probing)/**
+    - Control Byte Array and SSE-AVX-512 Mask Matching (_mm_cmpeq_epi8)
+    - H1-H2 Hash Splitting and 16-Way Parallel Probe Groups
+    - Swiss Table (SIMD Probing)
+    - Swiss Table 16-Way Parallel Group Search and Insert Operations
+    - Swiss Table Architecture (SIMD Metadata Probing)
+  - **06. Distributed Hash Ring/**
+    - Consistent Hashing Topology and Key Distribution Ring
+    - Consistent Hashing Virtual Nodes and Replication Strategies
+    - Cryptographic Hash Indexing and Merkle Trees
+    - Distributed Hash Ring
+    - Rendezvous (Highest Random Weight - HRW) Hashing vs Consistent Rings
+  - **07. Hash Functions & Resizing Architectures/**
+    - Cryptographic Hashes vs Hash Flooding Denial-of-Service Attacks (SipHash)
+    - Hash Functions & Resizing Architectures
+    - Incremental and Progressive Rehashing Mechanics (Redis Dict Resizing)
+    - Non-Cryptographic Fast Hashes (MurmurHash3, xxHash, CityHash)
+  - **08. Common Hash Table Algorithms & Operations/**
+    - Common Hash Table Algorithms & Operations
+    - Group Anagrams via Frequency Key Encoding
+    - Longest Consecutive Sequence in O(N) Time using Hash Table
+    - Subarray Sum Equals K (Prefix Sum with Hash Map)
+    - Two-Sum and Complement Lookup in O(N) Time via Hash Table
+  - Hash Tables
+- **11. Sets/**
+  - **01. Hash Set/**
+    - Hash Set Memory Overhead per Element vs Raw Buffers
+    - Hash Set vs Tree Set (O(1) Unordered vs O(log N) Sorted)
+    - Hash Set
+    - Set Add and Insert Elements
+    - Set Contains and Fast Membership Testing
+    - Set Difference and Symmetric Difference (A XOR B)
+    - Set Intersection Operation (A AND B)
+    - Set Invariants and Mathematical Deduplication
+    - Set Remove and Delete Elements
+    - Set Union Operation (A OR B)
+    - Sub-Array Subset and Superset Validation Algorithms
+  - **02. Tree Set/**
+    - In-Order Iterator Traversal and Symmetric Differences in Tree Sets
+    - Order-Statistic Tree Set (Finding K-th Smallest Element in O(log N))
+    - Tree Set Add, Remove, and Contains Operations
+    - Tree Set Architecture and Red-Black Tree Backing
+    - Tree Set Range Sub-Set Queries (Floor, Ceiling, Higher, Lower)
+    - Tree Set
+  - **03. Bit Set/**
+    - Bit Set Architecture and Memory Density
+    - Bit Set Set, Clear, Test, and Toggle Operations
+    - Bit Set for Graph Adjacency Bitmaps and Reachability Queries
+    - Bit Set
+    - Bitset Set Algebra (SIMD-Accelerated 64-Bit Words)
+    - Compressed Bitsets (Roaring Bitmap 3-Tier Container Architecture)
+  - **04. Disjoint Set Union/**
+    - DSU Find and Union Operations (State Transitions)
+    - DSU Path Compression Optimization
+    - DSU Union by Rank and Union by Size
+    - DSU with Rollback and Persistent Undo Operations
+    - Disjoint Set Union
+    - Kruskal's Minimum Spanning Tree via Disjoint Set Union
+    - Tarjan's Inverse Ackermann Function Bound for DSU
+  - **05. Common Set Algorithms & Operations/**
+    - Common Set Algorithms & Operations
+    - Connected Components Count in Grid using Sets
+    - Cycle Detection in Undirected Graph using Disjoint Sets
+    - Finding Missing and Duplicate Numbers using Sets
+    - Intersection and Union of Multiple Sorted Sequences via Sets
+  - Sets
+- **12. Multiset Bag/**
+  - **01. Hash-Based Multiset/**
+    - Hash-Based Multiset vs Balanced Tree Multiset
+    - Hash-Based Multiset
+    - Multi-Key Intersection and Jaccard Similarity on Bags
+    - Multiset Add and Frequency Increment
+    - Multiset Bag Invariants and Multiplicity Models
+    - Multiset Distinct Keys Traversal
+    - Multiset Query Key Frequency and Total Multiplicity
+    - Multiset Remove and Frequency Decrement
+    - Multiset Sliding Window Frequency Balancing
+    - Sliding Window Character and Anagram Matching via Hash Multiset
+  - **02. Tree-Based Multiset/**
+    - Equal-Range Query Mechanics (lower_bound and upper_bound on Multiset)
+    - Rank and Quantile Tracking on Dynamic Multiset Buffers
+    - Tree Multiset Insert, Erase, and Count Operations
+    - Tree-Based Multiset Architecture (std::multiset)
+    - Tree-Based Multiset
+    - std::multiset Red-Black Tree Duplicate Key Placement Policies
+  - **03. Common Multiset Algorithms & Operations/**
+    - Common Multiset Algorithms & Operations
+    - Minimum Window Substring containing All Characters of Pattern
+    - Sliding Window Median Tracking via Dual Multisets
+    - Top K Frequent Elements using Frequency Bucket Map
+  - Multiset Bag
+- **13. Map Dictionary/**
+  - **01. Hash Map/**
+    - Associative Map Invariants and Key Uniqueness
+    - Fast Insertion and Lookup Patterns (Compute-If-Absent, Upsert)
+    - Hash Map
+    - Key Immutability Invariant and Hash Code Mutation Gotchas
+    - Map Comma-Ok Pattern (Presence vs Zero Value)
+    - Map Contains Key (Membership Testing)
+    - Map Get and Lookup by Key
+    - Map Iteration Randomization and Hash Seed Security
+    - Map Key Hashability and Equality Constraints
+    - Map Key Set and Entry Set Iteration
+    - Map Load Factor and Dynamic Rehash Resizing
+    - Map Memory Footprint and Bucket Re-Allocation
+    - Map Put and Insert Key-Value Pairs
+    - Map Remove and Delete by Key
+  - **02. Ordered Tree Map/**
+    - Bi-Directional Range Queries on Balanced Tree Maps
+    - NavigableMap Operations (SubMap, HeadMap, TailMap Splices)
+    - Ordered Tree Map Architecture (std::map, Java TreeMap)
+    - Ordered Tree Map Put, Get, and Remove Operations
+    - Ordered Tree Map
+    - Prefix-Search and Lexicographical Sorting via Tree Maps
+    - Tree Map Range Queries (Range Scans, Min Key, Max Key)
+  - **03. Concurrent Map/**
+    - Concurrent Map Architecture and Lock Striping
+    - Concurrent Map Lock-Free Reads (Go sync.Map, Java ConcurrentHashMap)
+    - Concurrent Map Thread-Safe Put, Get, and CAS Update Operations
+    - Concurrent Map
+    - Lock Striping and Fine-Grained Segment Locks (Java 7 ConcurrentHashMap)
+    - Read-Copy-Update (RCU) and Left-Right Concurrency in Maps
+  - **04. Specialized Memory Maps/**
+    - EnumMap and Flat Array Direct-Index Maps for Compact Enums
+    - Memory-Mapped Key-Value Store (LMDB B-Tree Memory Architecture)
+    - Specialized Memory Maps
+    - Trie and Radix Tree Prefix Maps (Compact Key Compression)
+  - **05. Common Map Algorithms & Operations/**
+    - Common Map Algorithms & Operations
+    - LFU Cache Implementation (Frequency Map + Doubly Linked Lists)
+    - LRU Cache Implementation (Hash Map + Doubly Linked List)
+    - Trie-Based Prefix Autocomplete and Dictionary Lookups
+    - Word Pattern and Isomorphic String Mapping
+  - Map Dictionary
+- **14. Trees/**
+  - **01. Binary Tree/**
+    - Binary Tree Edge Cases and Optimization
+    - Binary Tree Foundations and Invariants
+    - Binary Tree Production Implementation and Complexity
+    - Binary Tree
+  - **02. BST/**
+    - BST Edge Cases and Optimization
+    - BST Foundations and Invariants
+    - BST Production Implementation and Complexity
+    - BST
+  - **03. AVL/**
+    - AVL Edge Cases and Optimization
+    - AVL Foundations and Invariants
+    - AVL Production Implementation and Complexity
+    - AVL
+  - **04. Red Black/**
+    - Red Black Edge Cases and Optimization
+    - Red Black Foundations and Invariants
+    - Red Black Production Implementation and Complexity
+    - Red Black
+  - **05. Trie/**
+    - Trie Edge Cases and Optimization
+    - Trie Foundations and Invariants
+    - Trie Production Implementation and Complexity
+    - Trie
+  - **06. Segment Tree/**
+    - Segment Tree Edge Cases and Optimization
+    - Segment Tree Foundations and Invariants
+    - Segment Tree Production Implementation and Complexity
+    - Segment Tree
+  - **07. Merge Sort Tree/**
+    - Merge Sort Tree Edge Cases and Optimization
+    - Merge Sort Tree Foundations and Invariants
+    - Merge Sort Tree Production Implementation and Complexity
+    - Merge Sort Tree
+  - **08. Segment Tree Beats/**
+    - Segment Tree Beats Edge Cases and Optimization
+    - Segment Tree Beats Foundations and Invariants
+    - Segment Tree Beats Production Implementation and Complexity
+    - Segment Tree Beats
+  - **09. Fenwick Tree/**
+    - Fenwick Tree Edge Cases and Optimization
+    - Fenwick Tree Foundations and Invariants
+    - Fenwick Tree Production Implementation and Complexity
+    - Fenwick Tree
+  - **10. 2d Segment Tree Bit/**
+    - 2d Segment Tree Bit Edge Cases and Optimization
+    - 2d Segment Tree Bit Foundations and Invariants
+    - 2d Segment Tree Bit Production Implementation and Complexity
+    - 2d Segment Tree Bit
+  - **11. B Tree/**
+    - B Tree Edge Cases and Optimization
+    - B Tree Foundations and Invariants
+    - B Tree Production Implementation and Complexity
+    - B Tree
+  - **12. Sparse Table Rmq/**
+    - Sparse Table Rmq Edge Cases and Optimization
+    - Sparse Table Rmq Foundations and Invariants
+    - Sparse Table Rmq Production Implementation and Complexity
+    - Sparse Table Rmq
+  - **13. Sqrt Decomposition Mos Algorithm/**
+    - Sqrt Decomposition Mos Algorithm Edge Cases and Optimization
+    - Sqrt Decomposition Mos Algorithm Foundations and Invariants
+    - Sqrt Decomposition Mos Algorithm Production Implementation and Complexity
+    - Sqrt Decomposition Mos Algorithm
+  - **14. B Plus Tree/**
+    - B Plus Tree Edge Cases and Optimization
+    - B Plus Tree Foundations and Invariants
+    - B Plus Tree Production Implementation and Complexity
+    - B Plus Tree
+  - **15. Interval Tree/**
+    - Interval Tree Edge Cases and Optimization
+    - Interval Tree Foundations and Invariants
+    - Interval Tree Production Implementation and Complexity
+    - Interval Tree
+  - **16. Quadtree Octree/**
+    - Quadtree Octree Edge Cases and Optimization
+    - Quadtree Octree Foundations and Invariants
+    - Quadtree Octree Production Implementation and Complexity
+    - Quadtree Octree
+  - **17. R Tree/**
+    - R Tree Edge Cases and Optimization
+    - R Tree Foundations and Invariants
+    - R Tree Production Implementation and Complexity
+    - R Tree
+  - **18. Two Three Tree/**
+    - Two Three Tree Edge Cases and Optimization
+    - Two Three Tree Foundations and Invariants
+    - Two Three Tree Production Implementation and Complexity
+    - Two Three Tree
+  - **19. Two Three Four Tree/**
+    - Two Three Four Tree Edge Cases and Optimization
+    - Two Three Four Tree Foundations and Invariants
+    - Two Three Four Tree Production Implementation and Complexity
+    - Two Three Four Tree
+  - Trees
+- **15. Heaps/**
+  - **01. Binary Heap/**
+    - Binary Heap Edge Cases and Optimization
+    - Binary Heap Foundations and Invariants
+    - Binary Heap Production Implementation and Complexity
+    - Binary Heap
+  - **02. Priority Queue/**
+    - Priority Queue Edge Cases and Optimization
+    - Priority Queue Foundations and Invariants
+    - Priority Queue Production Implementation and Complexity
+    - Priority Queue
+  - **03. Fibonacci Heap/**
+    - Fibonacci Heap Edge Cases and Optimization
+    - Fibonacci Heap Foundations and Invariants
+    - Fibonacci Heap Production Implementation and Complexity
+    - Fibonacci Heap
+  - **04. D Ary Heap/**
+    - D Ary Heap Edge Cases and Optimization
+    - D Ary Heap Foundations and Invariants
+    - D Ary Heap Production Implementation and Complexity
+    - D Ary Heap
+  - **05. Binomial Heap/**
+    - Binomial Heap Edge Cases and Optimization
+    - Binomial Heap Foundations and Invariants
+    - Binomial Heap Production Implementation and Complexity
+    - Binomial Heap
+  - **06. Pairing Heap/**
+    - Pairing Heap Edge Cases and Optimization
+    - Pairing Heap Foundations and Invariants
+    - Pairing Heap Production Implementation and Complexity
+    - Pairing Heap
+  - **07. Leftist Heap/**
+    - Leftist Heap Edge Cases and Optimization
+    - Leftist Heap Foundations and Invariants
+    - Leftist Heap Production Implementation and Complexity
+    - Leftist Heap
+  - **08. Skew Heap/**
+    - Skew Heap Edge Cases and Optimization
+    - Skew Heap Foundations and Invariants
+    - Skew Heap Production Implementation and Complexity
+    - Skew Heap
+  - Heaps
+- **16. Graphs/**
+  - **01. Representation/**
+    - Representation Edge Cases and Optimization
+    - Representation Foundations and Invariants
+    - Representation Production Implementation and Complexity
+    - Representation
+  - **02. BFS/**
+    - BFS Edge Cases and Optimization
+    - BFS Foundations and Invariants
+    - BFS Production Implementation and Complexity
+    - BFS
+  - **03. DFS/**
+    - DFS Edge Cases and Optimization
+    - DFS Foundations and Invariants
+    - DFS Production Implementation and Complexity
+    - DFS
+  - **04. Dijkstra/**
+    - Dijkstra Edge Cases and Optimization
+    - Dijkstra Foundations and Invariants
+    - Dijkstra Production Implementation and Complexity
+    - Dijkstra
+  - **05. Bellman Ford/**
+    - Bellman Ford Edge Cases and Optimization
+    - Bellman Ford Foundations and Invariants
+    - Bellman Ford Production Implementation and Complexity
+    - Bellman Ford
+  - **06. Floyd Warshall/**
+    - Floyd Warshall Edge Cases and Optimization
+    - Floyd Warshall Foundations and Invariants
+    - Floyd Warshall Production Implementation and Complexity
+    - Floyd Warshall
+  - **07. Johnson All Pairs/**
+    - Johnson All Pairs Edge Cases and Optimization
+    - Johnson All Pairs Foundations and Invariants
+    - Johnson All Pairs Production Implementation and Complexity
+    - Johnson All Pairs
+  - **08. Topological Sort/**
+    - Topological Sort Edge Cases and Optimization
+    - Topological Sort Foundations and Invariants
+    - Topological Sort Production Implementation and Complexity
+    - Topological Sort
+  - **09. Tarjan SCC/**
+    - Tarjan SCC Edge Cases and Optimization
+    - Tarjan SCC Foundations and Invariants
+    - Tarjan SCC Production Implementation and Complexity
+    - Tarjan SCC
+  - **10. A Star/**
+    - A Star Edge Cases and Optimization
+    - A Star Foundations and Invariants
+    - A Star Production Implementation and Complexity
+    - A Star
+  - **11. K Shortest Paths Yen/**
+    - K Shortest Paths Yen Edge Cases and Optimization
+    - K Shortest Paths Yen Foundations and Invariants
+    - K Shortest Paths Yen Production Implementation and Complexity
+    - K Shortest Paths Yen
+  - **12. MST Kruskal Prim/**
+    - MST Kruskal Prim Edge Cases and Optimization
+    - MST Kruskal Prim Foundations and Invariants
+    - MST Kruskal Prim Production Implementation and Complexity
+    - MST Kruskal Prim
+  - **13. Articulation Points Bridges/**
+    - Articulation Points Bridges Edge Cases and Optimization
+    - Articulation Points Bridges Foundations and Invariants
+    - Articulation Points Bridges Production Implementation and Complexity
+    - Articulation Points Bridges
+  - **14. Eulerian Path Circuit/**
+    - Eulerian Path Circuit Edge Cases and Optimization
+    - Eulerian Path Circuit Foundations and Invariants
+    - Eulerian Path Circuit Production Implementation and Complexity
+    - Eulerian Path Circuit
+  - **15. LCA/**
+    - LCA Edge Cases and Optimization
+    - LCA Foundations and Invariants
+    - LCA Production Implementation and Complexity
+    - LCA
+  - **16. Euler Tour Technique/**
+    - Euler Tour Technique Edge Cases and Optimization
+    - Euler Tour Technique Foundations and Invariants
+    - Euler Tour Technique Production Implementation and Complexity
+    - Euler Tour Technique
+  - **17. Heavy Light Decomposition/**
+    - Heavy Light Decomposition Edge Cases and Optimization
+    - Heavy Light Decomposition Foundations and Invariants
+    - Heavy Light Decomposition Production Implementation and Complexity
+    - Heavy Light Decomposition
+  - **18. Centroid Decomposition/**
+    - Centroid Decomposition Edge Cases and Optimization
+    - Centroid Decomposition Foundations and Invariants
+    - Centroid Decomposition Production Implementation and Complexity
+    - Centroid Decomposition
+  - **19. Max Flow Edmonds Karp Dinic/**
+    - Max Flow Edmonds Karp Dinic Edge Cases and Optimization
+    - Max Flow Edmonds Karp Dinic Foundations and Invariants
+    - Max Flow Edmonds Karp Dinic Production Implementation and Complexity
+    - Max Flow Edmonds Karp Dinic
+  - **20. Max Flow Push Relabel/**
+    - Max Flow Push Relabel Edge Cases and Optimization
+    - Max Flow Push Relabel Foundations and Invariants
+    - Max Flow Push Relabel Production Implementation and Complexity
+    - Max Flow Push Relabel
+  - **21. Min Cost Max Flow/**
+    - Min Cost Max Flow Edge Cases and Optimization
+    - Min Cost Max Flow Foundations and Invariants
+    - Min Cost Max Flow Production Implementation and Complexity
+    - Min Cost Max Flow
+  - **22. Stoer Wagner Global Min Cut/**
+    - Stoer Wagner Global Min Cut Edge Cases and Optimization
+    - Stoer Wagner Global Min Cut Foundations and Invariants
+    - Stoer Wagner Global Min Cut Production Implementation and Complexity
+    - Stoer Wagner Global Min Cut
+  - **23. Bipartite Matching/**
+    - Bipartite Matching Edge Cases and Optimization
+    - Bipartite Matching Foundations and Invariants
+    - Bipartite Matching Production Implementation and Complexity
+    - Bipartite Matching
+  - **24. Hopcroft Karp/**
+    - Hopcroft Karp Edge Cases and Optimization
+    - Hopcroft Karp Foundations and Invariants
+    - Hopcroft Karp Production Implementation and Complexity
+    - Hopcroft Karp
+  - **25. Hungarian Assignment/**
+    - Hungarian Assignment Edge Cases and Optimization
+    - Hungarian Assignment Foundations and Invariants
+    - Hungarian Assignment Production Implementation and Complexity
+    - Hungarian Assignment
+  - **26. Two SAT/**
+    - Two SAT Edge Cases and Optimization
+    - Two SAT Foundations and Invariants
+    - Two SAT Production Implementation and Complexity
+    - Two SAT
+  - **27. Small to Large Merging/**
+    - Small to Large Merging Edge Cases and Optimization
+    - Small to Large Merging Foundations and Invariants
+    - Small to Large Merging Production Implementation and Complexity
+    - Small to Large Merging
+  - **28. Zero One BFS/**
+    - Zero One BFS Edge Cases and Optimization
+    - Zero One BFS Foundations and Invariants
+    - Zero One BFS Production Implementation and Complexity
+    - Zero One BFS
+  - **29. Edge Vertex Connectivity/**
+    - Edge Vertex Connectivity Edge Cases and Optimization
+    - Edge Vertex Connectivity Foundations and Invariants
+    - Edge Vertex Connectivity Production Implementation and Complexity
+    - Edge Vertex Connectivity
+  - **30. Dominator Tree/**
+    - Dominator Tree Edge Cases and Optimization
+    - Dominator Tree Foundations and Invariants
+    - Dominator Tree Production Implementation and Complexity
+    - Dominator Tree
+  - **31. Kirchhoff Theorem/**
+    - Kirchhoff Theorem Edge Cases and Optimization
+    - Kirchhoff Theorem Foundations and Invariants
+    - Kirchhoff Theorem Production Implementation and Complexity
+    - Kirchhoff Theorem
+  - **32. Prufer Code/**
+    - Prufer Code Edge Cases and Optimization
+    - Prufer Code Foundations and Invariants
+    - Prufer Code Production Implementation and Complexity
+    - Prufer Code
+  - **33. Strong Orientation/**
+    - Strong Orientation Edge Cases and Optimization
+    - Strong Orientation Foundations and Invariants
+    - Strong Orientation Production Implementation and Complexity
+    - Strong Orientation
+  - **34. Graph Coloring/**
+    - Graph Coloring Edge Cases and Optimization
+    - Graph Coloring Foundations and Invariants
+    - Graph Coloring Production Implementation and Complexity
+    - Graph Coloring
+  - **35. Np Hard TSP Hamiltonian/**
+    - Np Hard TSP Hamiltonian Edge Cases and Optimization
+    - Np Hard TSP Hamiltonian Foundations and Invariants
+    - Np Hard TSP Hamiltonian Production Implementation and Complexity
+    - Np Hard TSP Hamiltonian
+  - **36. Planar Graph Faces/**
+    - Planar Graph Faces Edge Cases and Optimization
+    - Planar Graph Faces Foundations and Invariants
+    - Planar Graph Faces Production Implementation and Complexity
+    - Planar Graph Faces
+  - **37. Online Bridges/**
+    - Online Bridges Edge Cases and Optimization
+    - Online Bridges Foundations and Invariants
+    - Online Bridges Production Implementation and Complexity
+    - Online Bridges
+  - **38. Second Best MST/**
+    - Second Best MST Edge Cases and Optimization
+    - Second Best MST Foundations and Invariants
+    - Second Best MST Production Implementation and Complexity
+    - Second Best MST
+  - **39. Paths Fixed Length/**
+    - Paths Fixed Length Edge Cases and Optimization
+    - Paths Fixed Length Foundations and Invariants
+    - Paths Fixed Length Production Implementation and Complexity
+    - Paths Fixed Length
+  - Graphs
+- **17. Disjoint Set/**
+  - **01. Union Find/**
+    - Union Find Edge Cases and Optimization
+    - Union Find Foundations and Invariants
+    - Union Find Production Implementation and Complexity
+    - Union Find
+  - **02. Path Compression/**
+    - Path Compression Edge Cases and Optimization
+    - Path Compression Foundations and Invariants
+    - Path Compression Production Implementation and Complexity
+    - Path Compression
+  - **03. Union by Rank/**
+    - Union by Rank Edge Cases and Optimization
+    - Union by Rank Foundations and Invariants
+    - Union by Rank Production Implementation and Complexity
+    - Union by Rank
+  - **04. Offline LCA/**
+    - Offline LCA Edge Cases and Optimization
+    - Offline LCA Foundations and Invariants
+    - Offline LCA Production Implementation and Complexity
+    - Offline LCA
+  - Disjoint Set
+- **18. Probabilistic Data Structures/**
+  - **01. Bloom Filter/**
+    - Bloom Filter Edge Cases and Optimization
+    - Bloom Filter Foundations and Invariants
+    - Bloom Filter Production Implementation and Complexity
+    - Bloom Filter
+  - **02. Counting Bloom Filter/**
+    - Counting Bloom Filter Edge Cases and Optimization
+    - Counting Bloom Filter Foundations and Invariants
+    - Counting Bloom Filter Production Implementation and Complexity
+    - Counting Bloom Filter
+  - **03. Cuckoo Filter/**
+    - Cuckoo Filter Edge Cases and Optimization
+    - Cuckoo Filter Foundations and Invariants
+    - Cuckoo Filter Production Implementation and Complexity
+    - Cuckoo Filter
+  - **04. Count Min Sketch/**
+    - Count Min Sketch Edge Cases and Optimization
+    - Count Min Sketch Foundations and Invariants
+    - Count Min Sketch Production Implementation and Complexity
+    - Count Min Sketch
+  - **05. Hyperloglog/**
+    - Hyperloglog Edge Cases and Optimization
+    - Hyperloglog Foundations and Invariants
+    - Hyperloglog Production Implementation and Complexity
+    - Hyperloglog
+  - Probabilistic Data Structures
+- **19. Cache Eviction Structures/**
+  - **01. LRU Cache/**
+    - LRU Cache Edge Cases and Optimization
+    - LRU Cache Foundations and Invariants
+    - LRU Cache Production Implementation and Complexity
+    - LRU Cache
+  - **02. LFU Cache/**
+    - LFU Cache Edge Cases and Optimization
+    - LFU Cache Foundations and Invariants
+    - LFU Cache Production Implementation and Complexity
+    - LFU Cache
+  - **03. Mfu Cache/**
+    - Mfu Cache Edge Cases and Optimization
+    - Mfu Cache Foundations and Invariants
+    - Mfu Cache Production Implementation and Complexity
+    - Mfu Cache
+  - **04. Arc 2q Cache/**
+    - Arc 2q Cache Edge Cases and Optimization
+    - Arc 2q Cache Foundations and Invariants
+    - Arc 2q Cache Production Implementation and Complexity
+    - Arc 2q Cache
+  - Cache Eviction Structures
+- **20. Concurrent & Lock-Free Structures/**
+  - **01. Cas Atomic Primitives/**
+    - Cas Atomic Primitives Edge Cases and Optimization
+    - Cas Atomic Primitives Foundations and Invariants
+    - Cas Atomic Primitives Production Implementation and Complexity
+    - Cas Atomic Primitives
+  - **02. Lock Free Queue Michael Scott/**
+    - Lock Free Queue Michael Scott Edge Cases and Optimization
+    - Lock Free Queue Michael Scott Foundations and Invariants
+    - Lock Free Queue Michael Scott Production Implementation and Complexity
+    - Lock Free Queue Michael Scott
+  - **03. Lock Free Stack/**
+    - Lock Free Stack Edge Cases and Optimization
+    - Lock Free Stack Foundations and Invariants
+    - Lock Free Stack Production Implementation and Complexity
+    - Lock Free Stack
+  - **04. Concurrent Hash Map/**
+    - Concurrent Hash Map Edge Cases and Optimization
+    - Concurrent Hash Map Foundations and Invariants
+    - Concurrent Hash Map Production Implementation and Complexity
+    - Concurrent Hash Map
+  - **05. Rcu/**
+    - Rcu Edge Cases and Optimization
+    - Rcu Foundations and Invariants
+    - Rcu Production Implementation and Complexity
+    - Rcu
+  - **06. Hazard Pointers/**
+    - Hazard Pointers Edge Cases and Optimization
+    - Hazard Pointers Foundations and Invariants
+    - Hazard Pointers Production Implementation and Complexity
+    - Hazard Pointers
+  - Concurrent & Lock-Free Structures
+- **21. Advanced Trees & Specialized Tries/**
+  - **01. Persistent Segment Tree/**
+    - Persistent Segment Tree Edge Cases and Optimization
+    - Persistent Segment Tree Foundations and Invariants
+    - Persistent Segment Tree Production Implementation and Complexity
+    - Persistent Segment Tree
+  - **02. Link Cut Tree/**
+    - Link Cut Tree Edge Cases and Optimization
+    - Link Cut Tree Foundations and Invariants
+    - Link Cut Tree Production Implementation and Complexity
+    - Link Cut Tree
+  - **03. Wavelet Tree/**
+    - Wavelet Tree Edge Cases and Optimization
+    - Wavelet Tree Foundations and Invariants
+    - Wavelet Tree Production Implementation and Complexity
+    - Wavelet Tree
+  - **04. Van Emde Boas Tree/**
+    - Van Emde Boas Tree Edge Cases and Optimization
+    - Van Emde Boas Tree Foundations and Invariants
+    - Van Emde Boas Tree Production Implementation and Complexity
+    - Van Emde Boas Tree
+  - **05. Sqrt Tree/**
+    - Sqrt Tree Edge Cases and Optimization
+    - Sqrt Tree Foundations and Invariants
+    - Sqrt Tree Production Implementation and Complexity
+    - Sqrt Tree
+  - **06. Patricia Trie Radix/**
+    - Patricia Trie Radix Edge Cases and Optimization
+    - Patricia Trie Radix Foundations and Invariants
+    - Patricia Trie Radix Production Implementation and Complexity
+    - Patricia Trie Radix
+  - **07. Hash Array Mapped Trie/**
+    - Hash Array Mapped Trie Edge Cases and Optimization
+    - Hash Array Mapped Trie Foundations and Invariants
+    - Hash Array Mapped Trie Production Implementation and Complexity
+    - Hash Array Mapped Trie
+  - **08. Skip List/**
+    - Skip List Edge Cases and Optimization
+    - Skip List Foundations and Invariants
+    - Skip List Production Implementation and Complexity
+    - Skip List
+  - **09. Rope/**
+    - Rope Edge Cases and Optimization
+    - Rope Foundations and Invariants
+    - Rope Production Implementation and Complexity
+    - Rope
+  - **10. LSM Tree/**
+    - LSM Tree Edge Cases and Optimization
+    - LSM Tree Foundations and Invariants
+    - LSM Tree Production Implementation and Complexity
+    - LSM Tree
+  - **11. Merkle Tree/**
+    - Merkle Tree Edge Cases and Optimization
+    - Merkle Tree Foundations and Invariants
+    - Merkle Tree Production Implementation and Complexity
+    - Merkle Tree
+  - Advanced Trees & Specialized Tries
+- **22. Distributed Data Structures/**
+  - **01. CRDT Fundamentals/**
+    - CRDT Fundamentals Edge Cases and Optimization
+    - CRDT Fundamentals Foundations and Invariants
+    - CRDT Fundamentals Production Implementation and Complexity
+    - CRDT Fundamentals
+  - **02. State vs Operation Based CRDTs/**
+    - State vs Operation Based CRDTs Edge Cases and Optimization
+    - State vs Operation Based CRDTs Foundations and Invariants
+    - State vs Operation Based CRDTs Production Implementation and Complexity
+    - State vs Operation Based CRDTs
+  - **03. Counters G Pn/**
+    - Counters G Pn Edge Cases and Optimization
+    - Counters G Pn Foundations and Invariants
+    - Counters G Pn Production Implementation and Complexity
+    - Counters G Pn
+  - **04. Sets or Set LWW/**
+    - Sets or Set LWW Edge Cases and Optimization
+    - Sets or Set LWW Foundations and Invariants
+    - Sets or Set LWW Production Implementation and Complexity
+    - Sets or Set LWW
+  - **05. Sequences and Text CRDTs/**
+    - Sequences and Text CRDTs Edge Cases and Optimization
+    - Sequences and Text CRDTs Foundations and Invariants
+    - Sequences and Text CRDTs Production Implementation and Complexity
+    - Sequences and Text CRDTs
+  - **06. Erasure Coding and Reed Solomon/**
+    - Erasure Coding and Reed Solomon Edge Cases and Optimization
+    - Erasure Coding and Reed Solomon Foundations and Invariants
+    - Erasure Coding and Reed Solomon Production Implementation and Complexity
+    - Erasure Coding and Reed Solomon
+  - Distributed Data Structures
+- Data Structures
